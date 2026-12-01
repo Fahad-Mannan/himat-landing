@@ -134,7 +134,7 @@ def fig_margin_vs_tilt():
     ps.shared_legend_top(fig, h_, l_)
     ps.threshold_label(ax, 0.20, "C1 requirement\n0.20 m")
     y0 = ax.get_ylim()[0]
-    ax.text(MOUNT + 3.2, y0 + 0.04, "mount 49.0°\n±3° pitch band", color=INK, va="bottom")
+    ax.text(MOUNT + 3.2, y0 + 0.04, "mount 49.0°\n±3° effective-tilt band", color=INK, va="bottom")
     return ps.save(fig, "fig_margin_vs_tilt", OUT)
 
 
