@@ -1,0 +1,9 @@
+label,method,outcome,n,k,rate,ci95_lo,ci95_hi
+"ArduPilot-SITL, G1",hard_switch,success <= 0.30 m,30,30,1.0,0.8842966917779722,1.0
+"ArduPilot-SITL, G1",hard_switch,big miss > 1.0 m,30,0,0.0,0.0,0.11570330822202778
+"ArduPilot-SITL, G1",perception_aware,success <= 0.30 m,30,30,1.0,0.8842966917779722,1.0
+"ArduPilot-SITL, G1",perception_aware,big miss > 1.0 m,30,0,0.0,0.0,0.11570330822202778
+"ArduPilot-SITL, G1",small_only,success <= 0.30 m,30,30,1.0,0.8842966917779722,1.0
+"ArduPilot-SITL, G1",small_only,big miss > 1.0 m,30,0,0.0,0.0,0.11570330822202778
+"ArduPilot-SITL, G1",plnd_a_high,success <= 0.30 m,30,30,1.0,0.8842966917779722,1.0
+"ArduPilot-SITL, G1",plnd_a_high,big miss > 1.0 m,30,0,0.0,0.0,0.11570330822202778

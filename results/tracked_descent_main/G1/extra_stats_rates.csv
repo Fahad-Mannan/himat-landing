@@ -1,0 +1,9 @@
+label,outcome,method,n,k,rate,ci95_lo,ci95_hi
+ArduPilot-SITL,success <= 0.30 m,hard_switch_tracked,30,30,1.0,0.884,1.0
+ArduPilot-SITL,success <= 0.30 m,perception_aware_tracked,30,30,1.0,0.884,1.0
+ArduPilot-SITL,success <= 0.30 m,small_only_tracked,30,30,1.0,0.884,1.0
+ArduPilot-SITL,success <= 0.30 m,plnd_a_high,30,30,1.0,0.884,1.0
+ArduPilot-SITL,big miss > 1.0 m,hard_switch_tracked,30,0,0.0,0.0,0.116
+ArduPilot-SITL,big miss > 1.0 m,perception_aware_tracked,30,0,0.0,0.0,0.116
+ArduPilot-SITL,big miss > 1.0 m,small_only_tracked,30,0,0.0,0.0,0.116
+ArduPilot-SITL,big miss > 1.0 m,plnd_a_high,30,0,0.0,0.0,0.116

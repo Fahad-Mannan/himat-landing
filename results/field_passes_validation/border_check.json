@@ -1,0 +1,172 @@
+{
+ "label": "ArduPilot-SITL",
+ "n": 22,
+ "front_border_px_at_last_det": {
+  "median": -11.4,
+  "min": -27.7,
+  "max": 9.1
+ },
+ "down_border_px_at_first_det": {
+  "median": 2.9,
+  "min": -8.1,
+  "max": 23.7
+ },
+ "corr_front_border_vs_obs_minus_proj": -0.7,
+ "corr_abs_heading_vs_obs_minus_proj": 0.69,
+ "runs": [
+  {
+   "run": "hard_switch_fieldapp_G1_s0401_20261129_203606",
+   "front_border_px_at_last_det": -16.1,
+   "down_border_px_at_first_det": -4.8,
+   "heading_offset_deg": -14.5,
+   "obs_minus_proj_m": 0.09299999999999997
+  },
+  {
+   "run": "hard_switch_fieldapp_G1_s0402_20261129_203733",
+   "front_border_px_at_last_det": -9.0,
+   "down_border_px_at_first_det": 3.3,
+   "heading_offset_deg": -3.7,
+   "obs_minus_proj_m": 0.0040000000000000036
+  },
+  {
+   "run": "hard_switch_fieldapp_G1_s0403_20261129_203904",
+   "front_border_px_at_last_det": -10.6,
+   "down_border_px_at_first_det": 17.4,
+   "heading_offset_deg": -3.3,
+   "obs_minus_proj_m": -0.025000000000000022
+  },
+  {
+   "run": "hard_switch_fieldapp_G1_s0404_20261129_204032",
+   "front_border_px_at_last_det": -11.0,
+   "down_border_px_at_first_det": 8.5,
+   "heading_offset_deg": -3.2,
+   "obs_minus_proj_m": -0.0020000000000000018
+  },
+  {
+   "run": "hard_switch_fieldapp_G1_s0405_20261129_204200",
+   "front_border_px_at_last_det": -3.1,
+   "down_border_px_at_first_det": 2.5,
+   "heading_offset_deg": 7.5,
+   "obs_minus_proj_m": -0.01100000000000001
+  },
+  {
+   "run": "hard_switch_fieldapp_G1_s0406_20261129_204329",
+   "front_border_px_at_last_det": -25.9,
+   "down_border_px_at_first_det": -3.5,
+   "heading_offset_deg": 16.2,
+   "obs_minus_proj_m": 0.050999999999999934
+  },
+  {
+   "run": "hard_switch_fieldapp_G1_s0407_20261129_204457",
+   "front_border_px_at_last_det": -25.4,
+   "down_border_px_at_first_det": -6.2,
+   "heading_offset_deg": 17.9,
+   "obs_minus_proj_m": 0.21999999999999997
+  },
+  {
+   "run": "hard_switch_fieldapp_G1_s0408_20261129_204626",
+   "front_border_px_at_last_det": -6.2,
+   "down_border_px_at_first_det": 8.2,
+   "heading_offset_deg": -9.4,
+   "obs_minus_proj_m": 0.03700000000000003
+  },
+  {
+   "run": "hard_switch_fieldapp_G1_s0409_20261129_204754",
+   "front_border_px_at_last_det": -24.1,
+   "down_border_px_at_first_det": -0.4,
+   "heading_offset_deg": -12.0,
+   "obs_minus_proj_m": 0.131
+  },
+  {
+   "run": "hard_switch_fieldapp_G1_s0410_20261129_204922",
+   "front_border_px_at_last_det": -11.9,
+   "down_border_px_at_first_det": 10.5,
+   "heading_offset_deg": 11.4,
+   "obs_minus_proj_m": 0.04400000000000004
+  },
+  {
+   "run": "hard_switch_fieldapp_G2_s0401_20261129_210546",
+   "front_border_px_at_last_det": -13.9,
+   "down_border_px_at_first_det": -8.1,
+   "heading_offset_deg": -12.2,
+   "obs_minus_proj_m": 0.11599999999999999
+  },
+  {
+   "run": "hard_switch_fieldapp_G2_s0402_20261129_210717",
+   "front_border_px_at_last_det": -7.5,
+   "down_border_px_at_first_det": 5.6,
+   "heading_offset_deg": -8.9,
+   "obs_minus_proj_m": 0.025000000000000022
+  },
+  {
+   "run": "hard_switch_fieldapp_G2_s0403_20261129_210846",
+   "front_border_px_at_last_det": -5.4,
+   "down_border_px_at_first_det": 18.8,
+   "heading_offset_deg": -5.0,
+   "obs_minus_proj_m": -0.0030000000000000027
+  },
+  {
+   "run": "hard_switch_fieldapp_G2_s0404_20261129_211016",
+   "front_border_px_at_last_det": 9.1,
+   "down_border_px_at_first_det": -7.2,
+   "heading_offset_deg": -6.1,
+   "obs_minus_proj_m": 0.0030000000000000027
+  },
+  {
+   "run": "hard_switch_fieldapp_G2_s0405_20261129_211214",
+   "front_border_px_at_last_det": -7.8,
+   "down_border_px_at_first_det": 8.2,
+   "heading_offset_deg": 9.7,
+   "obs_minus_proj_m": 0.025000000000000022
+  },
+  {
+   "run": "hard_switch_fieldapp_G2_s0406_20261129_211345",
+   "front_border_px_at_last_det": -27.7,
+   "down_border_px_at_first_det": -1.7,
+   "heading_offset_deg": 15.8,
+   "obs_minus_proj_m": 0.14500000000000002
+  },
+  {
+   "run": "hard_switch_fieldapp_G2_s0407_20261129_211515",
+   "front_border_px_at_last_det": -26.4,
+   "down_border_px_at_first_det": -3.5,
+   "heading_offset_deg": 19.0,
+   "obs_minus_proj_m": 0.04799999999999993
+  },
+  {
+   "run": "hard_switch_fieldapp_G2_s0408_20261129_211656",
+   "front_border_px_at_last_det": -12.8,
+   "down_border_px_at_first_det": 0.4,
+   "heading_offset_deg": -6.8,
+   "obs_minus_proj_m": 0.05499999999999994
+  },
+  {
+   "run": "hard_switch_fieldapp_G2_s0409_20261129_211826",
+   "front_border_px_at_last_det": -16.8,
+   "down_border_px_at_first_det": 2.0,
+   "heading_offset_deg": -15.4,
+   "obs_minus_proj_m": 0.05600000000000005
+  },
+  {
+   "run": "hard_switch_fieldapp_G2_s0410_20261129_211955",
+   "front_border_px_at_last_det": -3.9,
+   "down_border_px_at_first_det": 23.7,
+   "heading_offset_deg": 11.2,
+   "obs_minus_proj_m": -0.03200000000000003
+  },
+  {
+   "run": "hs_happ2p5_shadow_G1_s0307_20261130_102628",
+   "front_border_px_at_last_det": -12.7,
+   "down_border_px_at_first_det": 8.7,
+   "heading_offset_deg": 2.6,
+   "obs_minus_proj_m": 0.0010000000000000009
+  },
+  {
+   "run": "hs_happ4p0_shadow_G1_s0307_20261130_102800",
+   "front_border_px_at_last_det": -3.2,
+   "down_border_px_at_first_det": 8.3,
+   "heading_offset_deg": 6.6,
+   "obs_minus_proj_m": 0.02400000000000002
+  }
+ ]
+}

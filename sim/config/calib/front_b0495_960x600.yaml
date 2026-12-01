@@ -1,0 +1,74 @@
+# Label bench. ChArUco calibration on the Pi (Fahad, 2026-11-29), calibrate_on_pi.py, OpenCV 4.10, plumb_bob,
+# board on a monitor, measured square 35.25 mm (marker 25.85 mm), outliers > 3x median RMS dropped once.
+# Copied unchanged from data/calib/front_960x600/calib_front_960x600.yaml (raw images stay in data/calib/, git-ignored).
+label: bench
+camera: front
+width: 960
+height: 600
+K:
+- 657.8957149097474
+- 0.0
+- 477.10502196569104
+- 0.0
+- 658.6159364250474
+- 310.10494141244567
+- 0.0
+- 0.0
+- 1.0
+D:
+- -0.044333570139719544
+- -0.02255877243382792
+- 0.0003612951794571305
+- -0.0006274524964942214
+- -0.006779134692912835
+distortion_model: plumb_bob
+rms_px: 0.6383
+n_images: 30
+dropped_outliers: []
+per_image_rms_px:
+  front_000.png: 0.577
+  front_001.png: 0.625
+  front_002.png: 0.696
+  front_003.png: 0.646
+  front_004.png: 0.595
+  front_005.png: 0.645
+  front_006.png: 0.403
+  front_007.png: 0.627
+  front_008.png: 0.766
+  front_009.png: 0.824
+  front_010.png: 0.687
+  front_011.png: 0.993
+  front_013.png: 0.922
+  front_014.png: 0.519
+  front_015.png: 0.394
+  front_016.png: 0.327
+  front_017.png: 0.322
+  front_018.png: 0.424
+  front_019.png: 0.434
+  front_020.png: 0.388
+  front_021.png: 0.518
+  front_022.png: 0.379
+  front_023.png: 0.444
+  front_024.png: 0.495
+  front_025.png: 0.521
+  front_026.png: 0.571
+  front_027.png: 0.673
+  front_028.png: 0.648
+  front_029.png: 0.559
+  front_030.png: 0.813
+fov_pinhole_deg:
+  h: 72.23
+  v: 48.98
+  d: 81.38
+board:
+  squares:
+  - 8
+  - 6
+  square_mm: 35.25
+  marker_mm: 25.85
+  dictionary: DICT_5X5_100
+  legacy_pattern: false
+  shown_on: monitor
+nominal_fx_px: 600.0
+opencv: 4.10.0
+mode_960x600_verdict: BINNED (full field of view)

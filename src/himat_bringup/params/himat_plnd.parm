@@ -1,0 +1,13 @@
+# Built-in precision landing baseline (loaded after himat.parm). Copter-4.6.3 names/values checked in
+# libraries/AC_PrecLand/AC_PrecLand.cpp. Values not listed keep their defaults (STRICT 1, RET_MAX 4,
+# TIMEOUT 4 s, XY_DIST_MAX 2.5 m, ALT_MIN 0.75 m, ALT_MAX 8 m, LAG 0.02 s, ACC_P_NSE 2.5).
+PLND_ENABLED    1
+PLND_TYPE       1        # MAVLink LANDING_TARGET (companion computer)
+PLND_EST_TYPE   1        # Kalman filter
+PLND_ORIENT     25       # camera facing down
+PLND_YAW_ALIGN  0
+# camera lever arm (body FRD, m): down camera MEASURED 2026-11-29 at base_link FLU (-0.02, +0.02, -0.17)
+# -> FRD (-0.02, -0.02, +0.17)
+PLND_CAM_POS_X  -0.02
+PLND_CAM_POS_Y  -0.02
+PLND_CAM_POS_Z  0.17

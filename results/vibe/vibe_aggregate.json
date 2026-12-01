@@ -1,0 +1,228 @@
+{
+ "label": "field",
+ "script": "scripts/analysis/vibe_aggregate.py",
+ "units": "m/s^2 (VIBE), counts (Clip)",
+ "airborne_definition": "BARO.Alt - first BARO.Alt > 1.5 m",
+ "logs": {
+  "F1_session1": {
+   "airborne_s_approx": 379.4,
+   "clip_total": 0,
+   "vibe_x_air": {
+    "n": 3794,
+    "median": 17.913,
+    "p95": 22.203,
+    "max": 31.038
+   },
+   "vibe_x_ground": {
+    "n": 2350,
+    "median": 0.022,
+    "p95": 2.598,
+    "max": 23.523
+   },
+   "vibe_y_air": {
+    "n": 3794,
+    "median": 28.55,
+    "p95": 41.189,
+    "max": 64.392
+   },
+   "vibe_y_ground": {
+    "n": 2350,
+    "median": 0.022,
+    "p95": 2.046,
+    "max": 43.7
+   },
+   "vibe_z_air": {
+    "n": 3794,
+    "median": 20.671,
+    "p95": 31.97,
+    "max": 50.01
+   },
+   "vibe_z_ground": {
+    "n": 2350,
+    "median": 0.024,
+    "p95": 1.401,
+    "max": 33.191
+   }
+  },
+  "F2_session2": {
+   "airborne_s_approx": 504.1,
+   "clip_total": 1,
+   "vibe_x_air": {
+    "n": 5041,
+    "median": 17.768,
+    "p95": 23.739,
+    "max": 63.236
+   },
+   "vibe_x_ground": {
+    "n": 89,
+    "median": 0.023,
+    "p95": 14.942,
+    "max": 20.33
+   },
+   "vibe_y_air": {
+    "n": 5041,
+    "median": 30.85,
+    "p95": 46.491,
+    "max": 70.497
+   },
+   "vibe_y_ground": {
+    "n": 89,
+    "median": 0.022,
+    "p95": 28.309,
+    "max": 34.699
+   },
+   "vibe_z_air": {
+    "n": 5041,
+    "median": 27.111,
+    "p95": 45.399,
+    "max": 65.255
+   },
+   "vibe_z_ground": {
+    "n": 89,
+    "median": 0.027,
+    "p95": 19.426,
+    "max": 25.506
+   }
+  },
+  "F3_session3": {
+   "airborne_s_approx": 306.9,
+   "clip_total": 0,
+   "vibe_x_air": {
+    "n": 3069,
+    "median": 12.017,
+    "p95": 21.959,
+    "max": 29.208
+   },
+   "vibe_x_ground": {
+    "n": 394,
+    "median": 0.022,
+    "p95": 8.788,
+    "max": 15.077
+   },
+   "vibe_y_air": {
+    "n": 3069,
+    "median": 22.499,
+    "p95": 42.056,
+    "max": 57.006
+   },
+   "vibe_y_ground": {
+    "n": 394,
+    "median": 0.022,
+    "p95": 12.863,
+    "max": 20.24
+   },
+   "vibe_z_air": {
+    "n": 3069,
+    "median": 24.952,
+    "p95": 46.084,
+    "max": 60.059
+   },
+   "vibe_z_ground": {
+    "n": 394,
+    "median": 0.024,
+    "p95": 8.485,
+    "max": 12.268
+   }
+  },
+  "F4_session3": {
+   "airborne_s_approx": 309.7,
+   "clip_total": 0,
+   "vibe_x_air": {
+    "n": 3097,
+    "median": 13.388,
+    "p95": 22.91,
+    "max": 37.88
+   },
+   "vibe_x_ground": {
+    "n": 252,
+    "median": 0.022,
+    "p95": 12.321,
+    "max": 15.123
+   },
+   "vibe_y_air": {
+    "n": 3097,
+    "median": 25.056,
+    "p95": 43.746,
+    "max": 60.33
+   },
+   "vibe_y_ground": {
+    "n": 252,
+    "median": 0.023,
+    "p95": 18.701,
+    "max": 21.931
+   },
+   "vibe_z_air": {
+    "n": 3097,
+    "median": 25.885,
+    "p95": 43.737,
+    "max": 60.608
+   },
+   "vibe_z_ground": {
+    "n": 252,
+    "median": 0.025,
+    "p95": 12.886,
+    "max": 20.023
+   }
+  },
+  "session2_not-in-paper": {
+   "airborne_s_approx": 329.3,
+   "clip_total": 0,
+   "vibe_x_air": {
+    "n": 3293,
+    "median": 18.713,
+    "p95": 25.564,
+    "max": 41.385
+   },
+   "vibe_x_ground": {
+    "n": 1249,
+    "median": 0.024,
+    "p95": 1.361,
+    "max": 20.337
+   },
+   "vibe_y_air": {
+    "n": 3293,
+    "median": 37.35,
+    "p95": 49.082,
+    "max": 62.914
+   },
+   "vibe_y_ground": {
+    "n": 1249,
+    "median": 0.023,
+    "p95": 1.977,
+    "max": 40.188
+   },
+   "vibe_z_air": {
+    "n": 3293,
+    "median": 30.76,
+    "p95": 43.322,
+    "max": 73.384
+   },
+   "vibe_z_ground": {
+    "n": 1249,
+    "median": 0.024,
+    "p95": 1.038,
+    "max": 29.491
+   }
+  }
+ },
+ "pooled_airborne": {
+  "x": {
+   "n": 18294,
+   "median": 16.859,
+   "p95": 23.32,
+   "max": 63.236
+  },
+  "y": {
+   "n": 18294,
+   "median": 29.517,
+   "p95": 46.177,
+   "max": 70.497
+  },
+  "z": {
+   "n": 18294,
+   "median": 25.031,
+   "p95": 43.783,
+   "max": 73.384
+  }
+ }
+}

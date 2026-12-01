@@ -1,0 +1,4 @@
+t0,t1,duration_s,n_det,det_rate_hz,det_fraction_est,longest_gap_s,range_median_m,range_min_m,range_max_m,margin_median,margin_p5,px_median,h_tag_median_m,pos_sd_m,label,run
+1426.47,1432.34,5.9,89,14.97,0.998,0.1,10.38,9.63,10.62,119.6,108.9,40.2,7.56,0.091,field,2026-11-30_F04_cmd
+1449.54,1454.79,5.2,80,15.07,1.0,0.1,9.71,8.88,10.52,155.7,140.1,45.3,7.96,0.061,field,2026-11-30_F04_cmd
+3165.37,3172.58,7.2,101,13.86,0.924,0.2,8.35,7.55,9.17,108.5,78.3,46.8,5.1,0.053,field,2026-11-30_F09_cmd

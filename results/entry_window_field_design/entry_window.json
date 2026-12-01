@@ -1,0 +1,20 @@
+{
+  "label": "theory",
+  "h_app_m": 4.0,
+  "mount_deg": 49.0,
+  "pitch_band_deg": 3.0,
+  "ranges_are": "horizontal distance from base_link to the guidance-tag centre along the approach line",
+  "pitch0": {
+    "R_min_m": 1.79,
+    "R_max_m": 8.85,
+    "contiguous": true
+  },
+  "all_pitch_in_band": {
+    "R_min_m": 2.01,
+    "R_max_m": 7.7,
+    "contiguous": true
+  },
+  "analytic_far_bound_eq_thmax_at_mount_plus_band_m": 7.7,
+  "landing_tag_offset_m": 0.65,
+  "lateral_half_width": "not modelled (2-D certificate)"
+}

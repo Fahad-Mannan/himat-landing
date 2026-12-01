@@ -1,0 +1,49 @@
+# Saturday-night batch (decision 2026-11-28), priorities A, B. C (GPS-free) is added after M6 is built and piloted.
+name: overnight_2026-11-28
+batches:
+  - name: A_main_certified_G2
+    configs: [src/himat_control/config/hard_switch.yaml, src/himat_control/config/perception_aware.yaml,
+              src/himat_control/config/small_only.yaml, src/himat_control/config/large_only.yaml,
+              src/himat_baselines/config/plnd_a.yaml, src/himat_baselines/config/plnd_a_high.yaml]
+    gps_levels: [G2]
+    seeds: "301-330"
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+  - name: B_rate_certified_G1
+    configs: [src/himat_control/config/hard_switch.yaml]
+    gps_levels: [G1]
+    seeds: "301-320"
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+    sweep: {keys: [render_profiles.campaign.down.rate_hz, render_profiles.campaign.front.rate_hz], values: [10, 5]}
+  - name: B_rate_naive37_G1
+    configs: [src/himat_control/config/hard_switch_naive37.yaml]
+    gps_levels: [G1]
+    seeds: "301-320"
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15, cameras.front.tilt_deg=37, approach.altitude_m=3.0,
+          approach.start_distance_m=11.35]
+    sweep: {keys: [render_profiles.campaign.down.rate_hz, render_profiles.campaign.front.rate_hz], values: [10, 5]}
+  - name: C_gpsfree_certified_G1
+    # M6 GPS-free: GPS (G1) until the guidance tag is acquired, then tag external nav; SITL GPS disabled
+    configs: [src/himat_control/config/hard_switch_gpsfree.yaml, src/himat_control/config/perception_aware_gpsfree.yaml]
+    gps_levels: [G1]
+    seeds: "301-320"
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+  # D: reduced stress grid (only if time remains before 09:00), hard_switch, G1, seeds 301-310, one factor at a
+  # time. Approach speed is a controller parameter (not a world --set key): not in this grid.
+  - name: D_stress_tagyaw
+    configs: [src/himat_control/config/hard_switch.yaml]
+    gps_levels: [G1]
+    seeds: "301-310"
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+    sweep: {keys: [tags.landing.yaw_deg, tags.guidance.yaw_deg], values: [45, 90]}
+  - name: D_stress_headingerr
+    configs: [src/himat_control/config/hard_switch.yaml]
+    gps_levels: [G1]
+    seeds: "301-310"
+    set: [spawn.offset_max_m=1.0]
+    sweep: {keys: [spawn.yaw_max_deg], values: [45]}
+  - name: D_stress_startoffset
+    configs: [src/himat_control/config/hard_switch.yaml]
+    gps_levels: [G1]
+    seeds: "301-310"
+    set: [spawn.yaw_max_deg=15]
+    sweep: {keys: [spawn.offset_max_m], values: [2.5]}

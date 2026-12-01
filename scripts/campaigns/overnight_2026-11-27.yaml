@@ -1,0 +1,21 @@
+# Overnight campaign 2026-11-27 (decision C.12). Nominal layout (0.65 m pad, tilt 37), G1, IMU on,
+# coverage logger on, campaign render profile (15 Hz fixed detection), paired seeds.
+# Tilt sweep: tilt 37 is NOT re-run; it is the main campaign's hard_switch runs, seeds 301-320 (identical
+# configuration), so the sweep batches cover 25, 30, 33, 40, 45 deg.
+name: overnight_2026-11-27
+batches:
+  - name: main_nominal_G1
+    configs: [src/himat_control/config/hard_switch.yaml, src/himat_control/config/perception_aware.yaml,
+              src/himat_baselines/config/plnd_a.yaml, src/himat_baselines/config/plnd_a_high.yaml,
+              src/himat_control/config/small_only.yaml, src/himat_control/config/large_only.yaml]
+    gps_levels: [G1]
+    seeds: "301-330"
+    profile: campaign
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+  - name: tilt_sweep_G1
+    configs: [src/himat_control/config/hard_switch.yaml]
+    gps_levels: [G1]
+    seeds: "301-320"
+    profile: campaign
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+    sweep: {key: cameras.front.tilt_deg, values: [25, 30, 33, 40, 45]}

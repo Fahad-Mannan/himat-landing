@@ -1,0 +1,36 @@
+# Raw logs and bulk data are not part of the release, except the companion-computer field run logs
+data/*
+!data/.gitkeep
+!data/field/
+!data/batches/
+data/batches/**/*.log
+
+# colcon / ROS 2 build products
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# ArduPilot SITL run artefacts
+eeprom.bin
+mav.parm
+mav.tlog*
+logs/
+terrain/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Generated Gazebo worlds (reproducible from sim/config + manifest.yaml)
+sim/generated/
+
+# Original field photos (camera metadata); the figures use metadata-free crops
+paper/figures/field_photos/

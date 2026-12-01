@@ -1,0 +1,18 @@
+{
+ "squares": [
+  8,
+  6
+ ],
+ "square_m": 0.029999999329447746,
+ "marker_m": 0.02199999988079071,
+ "dictionary": "DICT_5X5_100",
+ "legacy_pattern": false,
+ "n_inner_corners": 35,
+ "opencv": "5.1.0",
+ "page_mm": [
+  260.0,
+  200.0
+ ],
+ "margin_mm": 10.0,
+ "print_note": "Print at 100 % (actual size, no 'fit to page'). Measure the length of 7 squares along the long side and divide by 7; pass it as --square-mm."
+}

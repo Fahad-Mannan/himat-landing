@@ -1,0 +1,3 @@
+label,run,h_first_down_analysis_m,h_first_down_true_m,s_first_down_analysis_m,s_first_down_true_m,s_last_front_analysis_m,s_last_front_true_m,heading_offset_analysis_deg,heading_offset_true_deg,theta_eff_analysis_deg,theta_eff_true_deg,observed_overlap_m,pred_m_full_at_flown_m,pred_overlap_projected_m,pitch_down_at_first_down_analysis_deg,pitch_down_at_first_down_true_deg,pred_overlap_projected_endpoint_attitude_m
+ArduPilot-SITL,hs_happ2p5_shadow_G1_s0307_20261130_102628,2.498,2.501,-0.926,-0.911,-0.63,-0.607,2.6,4.0,50.08,50.14,0.296,0.311,0.235,-0.06,-0.03,0.295
+ArduPilot-SITL,hs_happ4p0_shadow_G1_s0307_20261130_102800,4.016,4.009,-1.805,-1.781,-1.026,-1.013,6.6,4.0,51.14,51.22,0.779,0.628,0.4,-2.09,-2.27,0.755

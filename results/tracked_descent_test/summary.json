@@ -1,0 +1,216 @@
+{
+ "label": "ArduPilot-SITL",
+ "by_level": {
+  "G1": {
+   "td": {
+    "n": 10,
+    "completed": 10,
+    "touchdown_detected": 10,
+    "land_requested": 10,
+    "succ10": [
+     7,
+     [
+      0.348,
+      0.933
+     ]
+    ],
+    "succ30": [
+     10,
+     [
+      0.692,
+      1.0
+     ]
+    ],
+    "td_err_median_m": 0.0696,
+    "td_err_p90_m": 0.1534,
+    "td_err_max_m": 0.26,
+    "drift_land_req_to_td_median_m": 0.0118,
+    "drift_0p8_to_td_median_p90_m": [
+     0.0691,
+     0.0903
+    ],
+    "land_req_height_median_m": 0.29,
+    "vz_touchdown_median_max_mps": [
+     0.369,
+     0.377
+    ],
+    "bounce_max_m": 0.0001,
+    "t_req_to_td_median_max_s": [
+     0.26,
+     0.52
+    ],
+    "paths": [
+     "SEARCH_GUIDANCE|APPROACH|HANDOFF|ALIGN|DESCEND|TRACKED_DESCENT|LAND|DONE"
+    ],
+    "td_end_reasons": {
+     "td_height": 10,
+     "td_blind_timeout": 0
+    }
+   },
+   "blind": {
+    "n": 10,
+    "completed": 10,
+    "touchdown_detected": 10,
+    "land_requested": 10,
+    "succ10": [
+     4,
+     [
+      0.122,
+      0.738
+     ]
+    ],
+    "succ30": [
+     10,
+     [
+      0.692,
+      1.0
+     ]
+    ],
+    "td_err_median_m": 0.1459,
+    "td_err_p90_m": 0.1989,
+    "td_err_max_m": 0.2755,
+    "drift_land_req_to_td_median_m": 0.0787,
+    "drift_0p8_to_td_median_p90_m": [
+     0.0788,
+     0.1178
+    ],
+    "land_req_height_median_m": 0.802,
+    "vz_touchdown_median_max_mps": [
+     0.354,
+     0.377
+    ],
+    "bounce_max_m": 0.0002,
+    "t_req_to_td_median_max_s": [
+     1.4,
+     1.42
+    ],
+    "paths": [
+     "SEARCH_GUIDANCE|APPROACH|HANDOFF|ALIGN|DESCEND|LAND|DONE"
+    ],
+    "td_end_reasons": null
+   },
+   "paired": {
+    "n_pairs": 10,
+    "td_minus_blind_median_m": -0.0321,
+    "tracked_better_seeds": 6,
+    "wilcoxon_p": 0.2754,
+    "succ30_tracked_only": 0,
+    "succ30_blind_only": 0,
+    "succ30_mcnemar_p": 1.0
+   }
+  },
+  "G2": {
+   "td": {
+    "n": 10,
+    "completed": 10,
+    "touchdown_detected": 10,
+    "land_requested": 10,
+    "succ10": [
+     8,
+     [
+      0.444,
+      0.975
+     ]
+    ],
+    "succ30": [
+     10,
+     [
+      0.692,
+      1.0
+     ]
+    ],
+    "td_err_median_m": 0.077,
+    "td_err_p90_m": 0.1228,
+    "td_err_max_m": 0.2486,
+    "drift_land_req_to_td_median_m": 0.0124,
+    "drift_0p8_to_td_median_p90_m": [
+     0.0807,
+     0.1233
+    ],
+    "land_req_height_median_m": 0.296,
+    "vz_touchdown_median_max_mps": [
+     0.355,
+     0.374
+    ],
+    "bounce_max_m": 0.0003,
+    "t_req_to_td_median_max_s": [
+     0.28,
+     0.52
+    ],
+    "paths": [
+     "SEARCH_GUIDANCE|APPROACH|HANDOFF|ALIGN|DESCEND|LOST_LANDING|BACKOFF|APPROACH|HANDOFF|ALIGN|DESCEND|TRACKED_DESCENT|LAND|DONE",
+     "SEARCH_GUIDANCE|APPROACH|HANDOFF|ALIGN|DESCEND|TRACKED_DESCENT|LAND|DONE",
+     "SEARCH_GUIDANCE|APPROACH|HANDOFF|ALIGN|LOST_LANDING|ALIGN|DESCEND|TRACKED_DESCENT|LAND|DONE"
+    ],
+    "td_end_reasons": {
+     "td_height": 10,
+     "td_blind_timeout": 0
+    }
+   },
+   "blind": {
+    "n": 10,
+    "completed": 10,
+    "touchdown_detected": 10,
+    "land_requested": 10,
+    "succ10": [
+     3,
+     [
+      0.067,
+      0.652
+     ]
+    ],
+    "succ30": [
+     9,
+     [
+      0.555,
+      0.997
+     ]
+    ],
+    "td_err_median_m": 0.1271,
+    "td_err_p90_m": 0.2393,
+    "td_err_max_m": 0.3527,
+    "drift_land_req_to_td_median_m": 0.1007,
+    "drift_0p8_to_td_median_p90_m": [
+     0.1001,
+     0.1596
+    ],
+    "land_req_height_median_m": 0.802,
+    "vz_touchdown_median_max_mps": [
+     0.355,
+     0.379
+    ],
+    "bounce_max_m": 0.0003,
+    "t_req_to_td_median_max_s": [
+     1.41,
+     1.43
+    ],
+    "paths": [
+     "SEARCH_GUIDANCE|APPROACH|HANDOFF|ALIGN|DESCEND|LAND|DONE",
+     "SEARCH_GUIDANCE|APPROACH|HANDOFF|ALIGN|LOST_LANDING|ALIGN|DESCEND|LAND|DONE"
+    ],
+    "td_end_reasons": null
+   },
+   "paired": {
+    "n_pairs": 10,
+    "td_minus_blind_median_m": -0.0762,
+    "tracked_better_seeds": 9,
+    "wilcoxon_p": 0.0039,
+    "succ30_tracked_only": 1,
+    "succ30_blind_only": 0,
+    "succ30_mcnemar_p": 1.0
+   }
+  }
+ },
+ "decision_criteria": {
+  "G1": {
+   "succ30_not_worse": true,
+   "median_improves": true,
+   "all_touchdowns_and_lands": true
+  },
+  "G2": {
+   "succ30_not_worse": true,
+   "median_improves": true,
+   "all_touchdowns_and_lands": true
+  }
+ }
+}

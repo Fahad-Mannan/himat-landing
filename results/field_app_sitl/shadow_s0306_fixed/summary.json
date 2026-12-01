@@ -1,0 +1,75 @@
+{
+ "label": "ArduPilot-SITL",
+ "run": "hard_switch_shadow_G1_s0306_20261129_100407",
+ "t_app_to_sim_offset_s": -172504.3164,
+ "offset_spread_s_p5_p95": [
+  -0.0111,
+  0.496
+ ],
+ "n_app_obs": 485,
+ "n_matched": 482,
+ "front_id0": {
+  "dt_img_s": {
+   "n": 119,
+   "median": -0.0076,
+   "p90_abs": 0.0162,
+   "mean": -0.0028
+  },
+  "d_range_m": {
+   "n": 119,
+   "median": 0.0002,
+   "p90_abs": 0.0316,
+   "mean": 0.0063
+  },
+  "err_rel_ros_m": {
+   "n": 105,
+   "median": 0.0606,
+   "p90_abs": 0.0689,
+   "mean": 0.0565
+  },
+  "err_rel_app_m": {
+   "n": 119,
+   "median": 0.0564,
+   "p90_abs": 0.0789,
+   "mean": 0.055
+  },
+  "d_rel_app_ros_m": {
+   "n": 105,
+   "median": 0.0124,
+   "p90_abs": 0.0194,
+   "mean": 0.0129
+  }
+ },
+ "down_id1": {
+  "dt_img_s": {
+   "n": 222,
+   "median": 0.0011,
+   "p90_abs": 0.0102,
+   "mean": 0.0032
+  },
+  "d_range_m": {
+   "n": 222,
+   "median": 0.0,
+   "p90_abs": 0.001,
+   "mean": -0.0001
+  },
+  "err_rel_ros_m": {
+   "n": 222,
+   "median": 0.0141,
+   "p90_abs": 0.0299,
+   "mean": 0.0158
+  },
+  "err_rel_app_m": {
+   "n": 222,
+   "median": 0.0185,
+   "p90_abs": 0.0256,
+   "mean": 0.017
+  },
+  "d_rel_app_ros_m": {
+   "n": 222,
+   "median": 0.0051,
+   "p90_abs": 0.0105,
+   "mean": 0.0056
+  }
+ }
+}

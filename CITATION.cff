@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "HiMAT: code and processed data for Hierarchical Multi-AprilTag (HiMAT) Guidance and Precision Landing for GPS-Denied UAV Operations"
+type: software
+license: MIT
+repository-code: "https://github.com/Fahad-Mannan/himat-landing"
+authors: &authors
+  - family-names: Mannan
+    given-names: Fahad
+    affiliation: "New Mexico Institute of Mining and Technology"
+  - family-names: Morris
+    given-names: Riley
+    affiliation: "New Mexico Institute of Mining and Technology"
+  - family-names: Dodge
+    given-names: Shawna
+    affiliation: "New Mexico Institute of Mining and Technology"
+  - family-names: Hassanalian
+    given-names: Mostafa
+    affiliation: "New Mexico Institute of Mining and Technology"
+preferred-citation:
+  type: conference-paper
+  title: "Hierarchical Multi-AprilTag (HiMAT) Guidance and Precision Landing for GPS-Denied UAV Operations"
+  authors: *authors
+  year: 2026

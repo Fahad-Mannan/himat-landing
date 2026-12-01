@@ -1,0 +1,18 @@
+# Pilot of the field design (2026-11-29): tilt 49.0, h_app 4.0, R_start 7.0 m to ID 0, calibrated cameras (equivalent
+# pinhole), measured lever arms, h_land 0.8 m for every method. 6 methods x 2 seeds (901 at G2, 902 at G1).
+name: pilot_2026-11-29
+batches:
+  - name: pilot29_fd_G2
+    configs: [src/himat_control/config/hard_switch.yaml, src/himat_control/config/perception_aware.yaml,
+              src/himat_control/config/small_only.yaml, src/himat_control/config/large_only.yaml,
+              src/himat_baselines/config/plnd_a.yaml, src/himat_baselines/config/plnd_a_high.yaml]
+    gps_levels: [G2]
+    seeds: [901]
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+  - name: pilot29_fd_G1
+    configs: [src/himat_control/config/hard_switch.yaml, src/himat_control/config/perception_aware.yaml,
+              src/himat_control/config/small_only.yaml, src/himat_control/config/large_only.yaml,
+              src/himat_baselines/config/plnd_a.yaml, src/himat_baselines/config/plnd_a_high.yaml]
+    gps_levels: [G1]
+    seeds: [902]
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]

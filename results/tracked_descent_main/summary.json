@@ -1,0 +1,513 @@
+{
+ "label": "ArduPilot-SITL",
+ "levels": {
+  "G2": {
+   "hard_switch": {
+    "n_pairs": 30,
+    "commits": [
+     "0f95adf20d",
+     "41904fc84e"
+    ],
+    "dirty": [
+     "False"
+    ],
+    "succ10": {
+     "tracked": [
+      20,
+      [
+       0.472,
+       0.827
+      ]
+     ],
+     "blind": [
+      9,
+      [
+       0.147,
+       0.494
+      ]
+     ],
+     "tracked_only": 11,
+     "blind_only": 0,
+     "mcnemar_p": 0.001
+    },
+    "succ30": {
+     "tracked": [
+      29,
+      [
+       0.828,
+       0.999
+      ]
+     ],
+     "blind": [
+      30,
+      [
+       0.884,
+       1.0
+      ]
+     ],
+     "tracked_only": 0,
+     "blind_only": 1,
+     "mcnemar_p": 1.0
+    },
+    "td_err_median_p90_m": {
+     "tracked": [
+      0.0675,
+      0.1372
+     ],
+     "blind": [
+      0.1439,
+      0.2256
+     ]
+    },
+    "paired_median_diff_m": -0.0496,
+    "tracked_better_seeds": 26,
+    "wilcoxon_p": 2.1e-05,
+    "final_segment_drift_m_median": {
+     "tracked": 0.0151,
+     "blind": 0.0932
+    },
+    "land_entry_height_m_median": {
+     "tracked": 0.285,
+     "blind": 0.7968
+    },
+    "land_entry_err_m_median": {
+     "tracked": 0.0592,
+     "blind": 0.0493
+    },
+    "td_end_reasons": {
+     "td_height": 29,
+     "td_blind_timeout": 0,
+     "td_touchdown_guard": 1,
+     "null": 0
+    },
+    "paths_tracked_with_td": 30,
+    "backoff_runs": {
+     "tracked": 0,
+     "blind": 0
+    }
+   },
+   "perception_aware": {
+    "n_pairs": 30,
+    "commits": [
+     "0f95adf20d",
+     "41904fc84e"
+    ],
+    "dirty": [
+     "False"
+    ],
+    "succ10": {
+     "tracked": [
+      17,
+      [
+       0.374,
+       0.745
+      ]
+     ],
+     "blind": [
+      8,
+      [
+       0.123,
+       0.459
+      ]
+     ],
+     "tracked_only": 9,
+     "blind_only": 0,
+     "mcnemar_p": 0.0039
+    },
+    "succ30": {
+     "tracked": [
+      29,
+      [
+       0.828,
+       0.999
+      ]
+     ],
+     "blind": [
+      28,
+      [
+       0.779,
+       0.992
+      ]
+     ],
+     "tracked_only": 1,
+     "blind_only": 0,
+     "mcnemar_p": 1.0
+    },
+    "td_err_median_p90_m": {
+     "tracked": [
+      0.0889,
+      0.1757
+     ],
+     "blind": [
+      0.1633,
+      0.2932
+     ]
+    },
+    "paired_median_diff_m": -0.0822,
+    "tracked_better_seeds": 28,
+    "wilcoxon_p": 0.0,
+    "final_segment_drift_m_median": {
+     "tracked": 0.0129,
+     "blind": 0.1183
+    },
+    "land_entry_height_m_median": {
+     "tracked": 0.2805,
+     "blind": 0.7937
+    },
+    "land_entry_err_m_median": {
+     "tracked": 0.0823,
+     "blind": 0.0593
+    },
+    "td_end_reasons": {
+     "td_height": 30,
+     "td_blind_timeout": 0,
+     "td_touchdown_guard": 0,
+     "null": 0
+    },
+    "paths_tracked_with_td": 30,
+    "backoff_runs": {
+     "tracked": 0,
+     "blind": 0
+    }
+   },
+   "small_only": {
+    "n_pairs": 30,
+    "commits": [
+     "0f95adf20d",
+     "41904fc84e"
+    ],
+    "dirty": [
+     "False"
+    ],
+    "succ10": {
+     "tracked": [
+      20,
+      [
+       0.472,
+       0.827
+      ]
+     ],
+     "blind": [
+      7,
+      [
+       0.099,
+       0.423
+      ]
+     ],
+     "tracked_only": 13,
+     "blind_only": 0,
+     "mcnemar_p": 0.0002
+    },
+    "succ30": {
+     "tracked": [
+      27,
+      [
+       0.735,
+       0.979
+      ]
+     ],
+     "blind": [
+      25,
+      [
+       0.653,
+       0.944
+      ]
+     ],
+     "tracked_only": 3,
+     "blind_only": 1,
+     "mcnemar_p": 0.625
+    },
+    "td_err_median_p90_m": {
+     "tracked": [
+      0.0808,
+      0.2393
+     ],
+     "blind": [
+      0.1788,
+      0.3501
+     ]
+    },
+    "paired_median_diff_m": -0.0927,
+    "tracked_better_seeds": 26,
+    "wilcoxon_p": 1.8e-05,
+    "final_segment_drift_m_median": {
+     "tracked": 0.013,
+     "blind": 0.1529
+    },
+    "land_entry_height_m_median": {
+     "tracked": 0.2857,
+     "blind": 0.7951
+    },
+    "land_entry_err_m_median": {
+     "tracked": 0.0712,
+     "blind": 0.0593
+    },
+    "td_end_reasons": {
+     "td_height": 27,
+     "td_blind_timeout": 0,
+     "td_touchdown_guard": 1,
+     "null": 2
+    },
+    "paths_tracked_with_td": 28,
+    "backoff_runs": {
+     "tracked": 0,
+     "blind": 0
+    }
+   }
+  },
+  "G1": {
+   "hard_switch": {
+    "n_pairs": 30,
+    "commits": [
+     "0f95adf20d",
+     "41904fc84e"
+    ],
+    "dirty": [
+     "False"
+    ],
+    "succ10": {
+     "tracked": [
+      30,
+      [
+       0.884,
+       1.0
+      ]
+     ],
+     "blind": [
+      18,
+      [
+       0.406,
+       0.773
+      ]
+     ],
+     "tracked_only": 12,
+     "blind_only": 0,
+     "mcnemar_p": 0.0005
+    },
+    "succ30": {
+     "tracked": [
+      30,
+      [
+       0.884,
+       1.0
+      ]
+     ],
+     "blind": [
+      30,
+      [
+       0.884,
+       1.0
+      ]
+     ],
+     "tracked_only": 0,
+     "blind_only": 0,
+     "mcnemar_p": 1.0
+    },
+    "td_err_median_p90_m": {
+     "tracked": [
+      0.0417,
+      0.063
+     ],
+     "blind": [
+      0.0764,
+      0.1474
+     ]
+    },
+    "paired_median_diff_m": -0.0488,
+    "tracked_better_seeds": 29,
+    "wilcoxon_p": 0.0,
+    "final_segment_drift_m_median": {
+     "tracked": 0.0068,
+     "blind": 0.0697
+    },
+    "land_entry_height_m_median": {
+     "tracked": 0.282,
+     "blind": 0.7947
+    },
+    "land_entry_err_m_median": {
+     "tracked": 0.0384,
+     "blind": 0.0447
+    },
+    "td_end_reasons": {
+     "td_height": 30,
+     "td_blind_timeout": 0,
+     "td_touchdown_guard": 0,
+     "null": 0
+    },
+    "paths_tracked_with_td": 30,
+    "backoff_runs": {
+     "tracked": 0,
+     "blind": 0
+    }
+   },
+   "perception_aware": {
+    "n_pairs": 30,
+    "commits": [
+     "0f95adf20d",
+     "41904fc84e"
+    ],
+    "dirty": [
+     "False"
+    ],
+    "succ10": {
+     "tracked": [
+      29,
+      [
+       0.828,
+       0.999
+      ]
+     ],
+     "blind": [
+      25,
+      [
+       0.653,
+       0.944
+      ]
+     ],
+     "tracked_only": 4,
+     "blind_only": 0,
+     "mcnemar_p": 0.125
+    },
+    "succ30": {
+     "tracked": [
+      30,
+      [
+       0.884,
+       1.0
+      ]
+     ],
+     "blind": [
+      30,
+      [
+       0.884,
+       1.0
+      ]
+     ],
+     "tracked_only": 0,
+     "blind_only": 0,
+     "mcnemar_p": 1.0
+    },
+    "td_err_median_p90_m": {
+     "tracked": [
+      0.0368,
+      0.0658
+     ],
+     "blind": [
+      0.0518,
+      0.129
+     ]
+    },
+    "paired_median_diff_m": -0.0148,
+    "tracked_better_seeds": 23,
+    "wilcoxon_p": 0.000667,
+    "final_segment_drift_m_median": {
+     "tracked": 0.0072,
+     "blind": 0.0506
+    },
+    "land_entry_height_m_median": {
+     "tracked": 0.2833,
+     "blind": 0.7974
+    },
+    "land_entry_err_m_median": {
+     "tracked": 0.0399,
+     "blind": 0.0315
+    },
+    "td_end_reasons": {
+     "td_height": 30,
+     "td_blind_timeout": 0,
+     "td_touchdown_guard": 0,
+     "null": 0
+    },
+    "paths_tracked_with_td": 30,
+    "backoff_runs": {
+     "tracked": 0,
+     "blind": 0
+    }
+   },
+   "small_only": {
+    "n_pairs": 30,
+    "commits": [
+     "0f95adf20d",
+     "41904fc84e"
+    ],
+    "dirty": [
+     "False"
+    ],
+    "succ10": {
+     "tracked": [
+      30,
+      [
+       0.884,
+       1.0
+      ]
+     ],
+     "blind": [
+      20,
+      [
+       0.472,
+       0.827
+      ]
+     ],
+     "tracked_only": 10,
+     "blind_only": 0,
+     "mcnemar_p": 0.002
+    },
+    "succ30": {
+     "tracked": [
+      30,
+      [
+       0.884,
+       1.0
+      ]
+     ],
+     "blind": [
+      30,
+      [
+       0.884,
+       1.0
+      ]
+     ],
+     "tracked_only": 0,
+     "blind_only": 0,
+     "mcnemar_p": 1.0
+    },
+    "td_err_median_p90_m": {
+     "tracked": [
+      0.0315,
+      0.0616
+     ],
+     "blind": [
+      0.0758,
+      0.1545
+     ]
+    },
+    "paired_median_diff_m": -0.0474,
+    "tracked_better_seeds": 25,
+    "wilcoxon_p": 1e-06,
+    "final_segment_drift_m_median": {
+     "tracked": 0.0067,
+     "blind": 0.0554
+    },
+    "land_entry_height_m_median": {
+     "tracked": 0.2857,
+     "blind": 0.7934
+    },
+    "land_entry_err_m_median": {
+     "tracked": 0.0322,
+     "blind": 0.0371
+    },
+    "td_end_reasons": {
+     "td_height": 30,
+     "td_blind_timeout": 0,
+     "td_touchdown_guard": 0,
+     "null": 0
+    },
+    "paths_tracked_with_td": 30,
+    "backoff_runs": {
+     "tracked": 0,
+     "blind": 0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,2 @@
+State path abbreviations: S = SEARCH_GUIDANCE, AP = APPROACH, H = HANDOFF, AL = ALIGN, D = DESCEND, TD = TRACKED_DESCENT, L = LAND, done = DONE, LOST = LOST_LANDING, BO = BACKOFF, ABORT = ABORT
+TD exit: tracked-descent exit reason; LAND h: controller height estimate at the LAND request. Manual: tape/eye from the data sheet ('<' = recorded as under that value, no direction). Log-based: field_touchdown_estimate.py, +/- sigma. (FS): the app's override latch fired (mode set by the autopilot, e.g. failsafe).

@@ -1,0 +1,71 @@
+label,cell,batch,seed,git_commit,touchdown_err_m
+"ArduPilot-SITL, G1",reference*,a_main_certified_G1,301,4ffc2dec9b,0.09794624226252265
+"ArduPilot-SITL, G1",reference*,a_main_certified_G1,302,4ffc2dec9b,0.07499756006584163
+"ArduPilot-SITL, G1",reference*,a_main_certified_G1,303,4ffc2dec9b,0.03393972819101095
+"ArduPilot-SITL, G1",reference*,a_main_certified_G1,304,4ffc2dec9b,0.03508854862349416
+"ArduPilot-SITL, G1",reference*,a_main_certified_G1,305,4ffc2dec9b,0.06495458036346806
+"ArduPilot-SITL, G1",reference*,a_main_certified_G1,306,4ffc2dec9b,0.04401700472300159
+"ArduPilot-SITL, G1",reference*,a_main_certified_G1,307,4ffc2dec9b,0.05224293301276386
+"ArduPilot-SITL, G1",reference*,a_main_certified_G1,308,4ffc2dec9b,0.020449810312463644
+"ArduPilot-SITL, G1",reference*,a_main_certified_G1,309,4ffc2dec9b,0.02231176527169963
+"ArduPilot-SITL, G1",reference*,a_main_certified_G1,310,4ffc2dec9b,0.008479743788619137
+"ArduPilot-SITL, G1",tag yaw 45°,D_stress_tagyaw_45,301,2ed4abac16,0.02643087248632025
+"ArduPilot-SITL, G1",tag yaw 45°,D_stress_tagyaw_45,302,2ed4abac16,0.04476129130228452
+"ArduPilot-SITL, G1",tag yaw 45°,D_stress_tagyaw_45,303,2ed4abac16,0.023052465965065865
+"ArduPilot-SITL, G1",tag yaw 45°,D_stress_tagyaw_45,304,2ed4abac16,0.028530838973660266
+"ArduPilot-SITL, G1",tag yaw 45°,D_stress_tagyaw_45,305,2ed4abac16,0.11775311378479474
+"ArduPilot-SITL, G1",tag yaw 45°,D_stress_tagyaw_45,306,2ed4abac16,0.05062440253845375
+"ArduPilot-SITL, G1",tag yaw 45°,D_stress_tagyaw_45,307,2ed4abac16,0.03812943028057249
+"ArduPilot-SITL, G1",tag yaw 45°,D_stress_tagyaw_45,308,2ed4abac16,0.018529303137964564
+"ArduPilot-SITL, G1",tag yaw 45°,D_stress_tagyaw_45,309,2ed4abac16,0.02902225949265166
+"ArduPilot-SITL, G1",tag yaw 45°,D_stress_tagyaw_45,310,2ed4abac16,0.014247041714809432
+"ArduPilot-SITL, G1",tag yaw 90°,D_stress_tagyaw_90,301,2ed4abac16,0.03546576443799551
+"ArduPilot-SITL, G1",tag yaw 90°,D_stress_tagyaw_90,302,2ed4abac16,0.02899257290376067
+"ArduPilot-SITL, G1",tag yaw 90°,D_stress_tagyaw_90,303,2ed4abac16,0.03526844339219045
+"ArduPilot-SITL, G1",tag yaw 90°,D_stress_tagyaw_90,304,2ed4abac16,0.009637310152564561
+"ArduPilot-SITL, G1",tag yaw 90°,D_stress_tagyaw_90,305,2ed4abac16,0.06804829173448064
+"ArduPilot-SITL, G1",tag yaw 90°,D_stress_tagyaw_90,306,2ed4abac16,0.04517106138314809
+"ArduPilot-SITL, G1",tag yaw 90°,D_stress_tagyaw_90,307,2ed4abac16,0.035466767075379664
+"ArduPilot-SITL, G1",tag yaw 90°,D_stress_tagyaw_90,308,2ed4abac16,0.026453647967693915
+"ArduPilot-SITL, G1",tag yaw 90°,D_stress_tagyaw_90,309,2ed4abac16,0.06649433444416643
+"ArduPilot-SITL, G1",tag yaw 90°,D_stress_tagyaw_90,310,2ed4abac16,0.022823574816782134
+"ArduPilot-SITL, G1","heading error
+±45°",D_stress_headingerr_45,301,2ed4abac16,0.029506443866273557
+"ArduPilot-SITL, G1","heading error
+±45°",D_stress_headingerr_45,302,2ed4abac16,0.06704149619563712
+"ArduPilot-SITL, G1","heading error
+±45°",D_stress_headingerr_45,303,2ed4abac16,0.045337844566876576
+"ArduPilot-SITL, G1","heading error
+±45°",D_stress_headingerr_45,304,2ed4abac16,0.03866855270022194
+"ArduPilot-SITL, G1","heading error
+±45°",D_stress_headingerr_45,305,2ed4abac16,0.08166262896083466
+"ArduPilot-SITL, G1","heading error
+±45°",D_stress_headingerr_45,306,2ed4abac16,0.03638020182102676
+"ArduPilot-SITL, G1","heading error
+±45°",D_stress_headingerr_45,307,2ed4abac16,0.03285924504094887
+"ArduPilot-SITL, G1","heading error
+±45°",D_stress_headingerr_45,308,2ed4abac16,0.01296002494116608
+"ArduPilot-SITL, G1","heading error
+±45°",D_stress_headingerr_45,309,2ed4abac16,0.043019568860611014
+"ArduPilot-SITL, G1","heading error
+±45°",D_stress_headingerr_45,310,2ed4abac16,0.0035079616420521154
+"ArduPilot-SITL, G1","start offset
+2.5 m",D_stress_startoffset_2.5,301,2ed4abac16,0.12413898415889955
+"ArduPilot-SITL, G1","start offset
+2.5 m",D_stress_startoffset_2.5,302,2ed4abac16,0.04624072098718913
+"ArduPilot-SITL, G1","start offset
+2.5 m",D_stress_startoffset_2.5,303,2ed4abac16,0.03579155757507966
+"ArduPilot-SITL, G1","start offset
+2.5 m",D_stress_startoffset_2.5,304,2ed4abac16,0.028493788358007963
+"ArduPilot-SITL, G1","start offset
+2.5 m",D_stress_startoffset_2.5,305,2ed4abac16,0.060823720114602436
+"ArduPilot-SITL, G1","start offset
+2.5 m",D_stress_startoffset_2.5,306,2ed4abac16,0.045011373917556316
+"ArduPilot-SITL, G1","start offset
+2.5 m",D_stress_startoffset_2.5,307,2ed4abac16,0.042394177736685024
+"ArduPilot-SITL, G1","start offset
+2.5 m",D_stress_startoffset_2.5,308,2ed4abac16,0.004174454927238253
+"ArduPilot-SITL, G1","start offset
+2.5 m",D_stress_startoffset_2.5,309,2ed4abac16,0.017824323841228427
+"ArduPilot-SITL, G1","start offset
+2.5 m",D_stress_startoffset_2.5,310,2ed4abac16,0.01895388328660331

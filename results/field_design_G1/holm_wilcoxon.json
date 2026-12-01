@@ -1,0 +1,112 @@
+{
+ "label": "ArduPilot-SITL",
+ "source": "results/field_design_G1/paired.csv (wilcoxon_p, 4 decimals)",
+ "method": "Holm step-down, family = all 15 paired Wilcoxon tests, alpha 0.05",
+ "tests": [
+  {
+   "a": "hard_switch",
+   "b": "perception_aware",
+   "p": 0.0012,
+   "p_holm": 0.012,
+   "reject_0.05": true
+  },
+  {
+   "a": "hard_switch",
+   "b": "small_only",
+   "p": 0.0732,
+   "p_holm": 0.5336,
+   "reject_0.05": false
+  },
+  {
+   "a": "hard_switch",
+   "b": "large_only",
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject_0.05": true
+  },
+  {
+   "a": "hard_switch",
+   "b": "plnd_a",
+   "p": 0.4898,
+   "p_holm": 1.0,
+   "reject_0.05": false
+  },
+  {
+   "a": "hard_switch",
+   "b": "plnd_a_high",
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject_0.05": true
+  },
+  {
+   "a": "perception_aware",
+   "b": "small_only",
+   "p": 0.1004,
+   "p_holm": 0.5336,
+   "reject_0.05": false
+  },
+  {
+   "a": "perception_aware",
+   "b": "large_only",
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject_0.05": true
+  },
+  {
+   "a": "perception_aware",
+   "b": "plnd_a",
+   "p": 0.3818,
+   "p_holm": 1.0,
+   "reject_0.05": false
+  },
+  {
+   "a": "perception_aware",
+   "b": "plnd_a_high",
+   "p": 0.1094,
+   "p_holm": 0.5336,
+   "reject_0.05": false
+  },
+  {
+   "a": "small_only",
+   "b": "large_only",
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject_0.05": true
+  },
+  {
+   "a": "small_only",
+   "b": "plnd_a",
+   "p": 0.8553,
+   "p_holm": 1.0,
+   "reject_0.05": false
+  },
+  {
+   "a": "small_only",
+   "b": "plnd_a_high",
+   "p": 0.0093,
+   "p_holm": 0.0837,
+   "reject_0.05": false
+  },
+  {
+   "a": "large_only",
+   "b": "plnd_a",
+   "p": 0.0667,
+   "p_holm": 0.5336,
+   "reject_0.05": false
+  },
+  {
+   "a": "large_only",
+   "b": "plnd_a_high",
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject_0.05": true
+  },
+  {
+   "a": "plnd_a",
+   "b": "plnd_a_high",
+   "p": 0.0803,
+   "p_holm": 0.5336,
+   "reject_0.05": false
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+label,a,b,n_pairs,n_err_pairs,td_err_median_diff_a_minus_b_m,a_better_seeds,b_better_seeds,wilcoxon_p,succ10_a_only,succ10_b_only,mcnemar_exact_p
+ArduPilot-SITL,hard_switch_gpsfree,perception_aware_gpsfree,20,20,-0.0025,12,8,0.3884,0,0,1.0

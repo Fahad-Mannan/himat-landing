@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>himat_baselines</name>
+  <version>0.1.0</version>
+  <description>Baselines for HiMAT: ArduPilot built-in precision landing (PLND-A) bridge and mission</description>
+  <maintainer email="himat-maintainer@example.com">Fahad Mannan</maintainer>
+  <license>BSD-3-Clause</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>mavros_msgs</exec_depend>
+  <exec_depend>himat_msgs</exec_depend>
+  <exec_depend>himat_simtools</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

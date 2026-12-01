@@ -1,0 +1,140 @@
+{
+ "label": "ArduPilot-SITL, post-hoc",
+ "n_seeds": 10,
+ "seeds": [
+  401,
+  402,
+  403,
+  404,
+  405,
+  406,
+  407,
+  408,
+  409,
+  410
+ ],
+ "arms": {
+  "main": {
+   "n": 10,
+   "within_0.10": 9,
+   "ci_0.10": [
+    0.5549838829718047,
+    0.9974714214555382
+   ],
+   "within_0.30": 10,
+   "ci_0.30": [
+    0.6915028921812392,
+    1.0
+   ],
+   "median_m": 0.0431,
+   "p90_m": 0.0745,
+   "td_exit": {
+    "td_height": 10
+   },
+   "land_h_range": [
+    0.268,
+    0.289
+   ],
+   "commits": [
+    "2d04ec3"
+   ]
+  },
+  "fix_0": {
+   "n": 10,
+   "within_0.10": 9,
+   "ci_0.10": [
+    0.5549838829718047,
+    0.9974714214555382
+   ],
+   "within_0.30": 10,
+   "ci_0.30": [
+    0.6915028921812392,
+    1.0
+   ],
+   "median_m": 0.0394,
+   "p90_m": 0.1016,
+   "td_exit": {
+    "td_height": 10
+   },
+   "land_h_range": [
+    0.264,
+    0.291
+   ],
+   "commits": [
+    "79a80a3"
+   ]
+  },
+  "fix_10.2": {
+   "n": 10,
+   "within_0.10": 8,
+   "ci_0.10": [
+    0.4439045376923585,
+    0.9747892736731666
+   ],
+   "within_0.30": 10,
+   "ci_0.30": [
+    0.6915028921812392,
+    1.0
+   ],
+   "median_m": 0.0456,
+   "p90_m": 0.1769,
+   "td_exit": {
+    "td_height": 10
+   },
+   "land_h_range": [
+    0.269,
+    0.292
+   ],
+   "commits": [
+    "79a80a3"
+   ]
+  }
+ },
+ "comparisons": {
+  "fix_0 vs main": {
+   "paths_identical": "9/10",
+   "median_diff_m": -0.0149,
+   "wilcoxon_p": 0.625,
+   "mcnemar_0.10": {
+    "fix_0_only": 1,
+    "main_only": 1,
+    "p": 1.0
+   },
+   "mcnemar_0.30": {
+    "fix_0_only": 0,
+    "main_only": 0,
+    "p": 1.0
+   }
+  },
+  "fix_10.2 vs fix_0": {
+   "paths_identical": "10/10",
+   "median_diff_m": 0.0195,
+   "wilcoxon_p": 0.084,
+   "mcnemar_0.10": {
+    "fix_10.2_only": 0,
+    "fix_0_only": 1,
+    "p": 1.0
+   },
+   "mcnemar_0.30": {
+    "fix_10.2_only": 0,
+    "fix_0_only": 0,
+    "p": 1.0
+   }
+  },
+  "fix_10.2 vs main": {
+   "paths_identical": "9/10",
+   "median_diff_m": 0.0038,
+   "wilcoxon_p": 0.5566,
+   "mcnemar_0.10": {
+    "fix_10.2_only": 1,
+    "main_only": 2,
+    "p": 1.0
+   },
+   "mcnemar_0.30": {
+    "fix_10.2_only": 0,
+    "main_only": 0,
+    "p": 1.0
+   }
+  }
+ }
+}

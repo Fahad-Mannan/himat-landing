@@ -1,0 +1,37 @@
+description: Surveyed HiMAT layout (controller input). b = landing-tag centre minus
+  guidance-tag centre; b_tagframe in the guidance-tag frame (x right, y image-top,
+  z up), b_enu in local ENU (north-aligned).
+guidance:
+  id: 0
+  black_edge_m: 0.75
+landing:
+  id: 1
+  black_edge_m: 0.178
+b_tagframe_m:
+- 0.0
+- -0.65
+- 0.0
+b_enu_m:
+- 0.0
+- -0.65
+- 0.0
+approach_heading_deg: 0.0
+approach_yaw_enu_rad: 1.570796327
+vehicle_rest_height_m: 0.22
+cameras_yaml: cameras.yaml
+front_tilt_deg: 49.0
+front_vfov_deg: 49.429016
+down_half_fov_along_deg: 23.9787
+front_half_near_deg: 23.9155
+front_half_far_deg: 25.5136
+guidance_black_edge_m: 0.75
+detector:
+  down:
+    decimate: 2.0
+    threads: 2
+  front:
+    decimate: 2.0
+    threads: 2
+camera_rates_hz:
+  down: 15
+  front: 15

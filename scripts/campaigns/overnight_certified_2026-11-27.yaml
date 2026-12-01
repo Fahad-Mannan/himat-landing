@@ -1,0 +1,30 @@
+# Overnight campaign 2026-11-27 (night), CERTIFIED nominal (size-aware certificate): one-pad layout L_par -0.65 m,
+# mount tilt 47.5 deg, h_app 4.0 m, start 8.0 m from the guidance tag. G1, IMU on, coverage logger on,
+# campaign render profile (15 Hz fixed detection), paired seeds. Order fixed by Fahad: a, b, c.
+# c: tilt 47.5 is not re-run; it is the main campaign's hard_switch runs, seeds 301-320 (identical configuration).
+name: overnight_certified_2026-11-27
+batches:
+  - name: a_main_certified_G1
+    configs: [src/himat_control/config/hard_switch.yaml, src/himat_control/config/perception_aware.yaml,
+              src/himat_baselines/config/plnd_a.yaml, src/himat_baselines/config/plnd_a_high.yaml,
+              src/himat_control/config/small_only.yaml, src/himat_control/config/large_only.yaml]
+    gps_levels: [G1]
+    seeds: "301-330"
+    profile: campaign
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+  - name: b_naive37_G1
+    configs: [src/himat_control/config/hard_switch_naive37.yaml, src/himat_control/config/perception_aware_naive37.yaml]
+    gps_levels: [G1]
+    seeds: "301-320"
+    profile: campaign
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15, cameras.front.tilt_deg=37, approach.altitude_m=3.0,
+          approach.start_distance_m=11.35]
+  - name: c_tilt_sweep_certified_G1
+    configs: [src/himat_control/config/hard_switch.yaml]
+    gps_levels: [G1]
+    seeds: "301-320"
+    profile: campaign
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+    # size-aware window at h 4 m, R 8 m: [40.5, 52.3] deg -> edges -3/0/+3 (55.3 capped at the approved 55),
+    # plus 37 (~ lower edge - 3.5)
+    sweep: {key: cameras.front.tilt_deg, values: [37, 40.5, 43.5, 49.5, 52.5, 55]}

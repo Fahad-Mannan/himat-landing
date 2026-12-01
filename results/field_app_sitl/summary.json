@@ -1,0 +1,20 @@
+{
+ "label": "ArduPilot-SITL",
+ "n_pairs": 5,
+ "n_ros": 5,
+ "n_app": 5,
+ "ros_completed": 5,
+ "app_completed": 5,
+ "same_state_path": 4,
+ "ros_succ10": 5,
+ "app_succ10": 4,
+ "ros_td_err_median_m": 0.0414,
+ "app_td_err_median_m": 0.0748,
+ "td_err_diff_median_m": 0.0394,
+ "td_err_diff_max_abs_m": 0.0781,
+ "wilcoxon_p": 0.1875,
+ "ros_time_to_land_median_s": 24.8,
+ "app_time_to_land_median_s": 25.1266,
+ "ros_core_to_align_median_s": 6.35,
+ "app_core_to_align_median_s": 6.377
+}

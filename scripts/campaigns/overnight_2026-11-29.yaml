@@ -1,0 +1,28 @@
+# Sunday-night batch (decision 2026-11-29, PRE-REGISTERED before results; reported whatever it shows).
+# Field design: tilt 49.0 deg, h_app 4.0 m, R_start 7.0 m to ID 0 (6.35 m to ID 1), calibrated cameras (equivalent
+# pinhole with the true edge angles), measured lever arms, h_land 0.8 m for every method, PLND_CAM_POS measured.
+# All 6 methods, paired seeds 301-330, G2 then G1. Cut rule (Fahad): if the ETA goes past 08:00, G1 is cut to the two
+# HiMAT variants + PLND-A-high + small-only: G1 is split so the cut drops G1_rest (large-only, PLND-A), which is
+# `optional` and skipped automatically if its projected end passes the deadline.
+name: overnight_2026-11-29
+deadline: "2026-11-30 08:00"
+batches:
+  - name: FD_main_G2
+    configs: [src/himat_control/config/hard_switch.yaml, src/himat_control/config/perception_aware.yaml,
+              src/himat_control/config/small_only.yaml, src/himat_control/config/large_only.yaml,
+              src/himat_baselines/config/plnd_a.yaml, src/himat_baselines/config/plnd_a_high.yaml]
+    gps_levels: [G2]
+    seeds: "301-330"
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+  - name: FD_main_G1_core
+    configs: [src/himat_control/config/hard_switch.yaml, src/himat_control/config/perception_aware.yaml,
+              src/himat_baselines/config/plnd_a_high.yaml, src/himat_control/config/small_only.yaml]
+    gps_levels: [G1]
+    seeds: "301-330"
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]
+  - name: FD_main_G1_rest
+    optional: true
+    configs: [src/himat_control/config/large_only.yaml, src/himat_baselines/config/plnd_a.yaml]
+    gps_levels: [G1]
+    seeds: "301-330"
+    set: [spawn.offset_max_m=1.0, spawn.yaw_max_deg=15]

@@ -1,0 +1,58 @@
+{
+ "label": "theory (size-aware certificate, true edge angles of the calibrated lenses (bench); sim placeholder detection limits px_min 30, view_max 73 deg)",
+ "camera_inputs": {
+  "beta_d_deg": 23.9787,
+  "beta_d_rear_deg": 22.217,
+  "alpha_near_deg": 23.9155,
+  "alpha_far_deg": 25.5136,
+  "front_vfov_deg": 49.429,
+  "down_hfov_deg": 46.1957,
+  "front_lens": {
+   "fx": 657.8957149097474,
+   "fy": 658.6159364250474,
+   "cx": 477.10502196569104,
+   "cy": 310.10494141244567,
+   "D": [
+    -0.044333570139719544,
+    -0.02255877243382792,
+    0.0003612951794571305,
+    -0.0006274524964942214,
+    -0.006779134692912835
+   ],
+   "width": 960.0,
+   "height": 600.0
+  }
+ },
+ "sources": {
+  "down": "calibration sim/config/calib/down_b0445_1456x1088.yaml",
+  "front": "calibration sim/config/calib/front_b0495_960x600.yaml"
+ },
+ "R_min_m": 7.0,
+ "n_grid": 6235,
+ "n_feasible": 12,
+ "by_h": {
+  "3": null,
+  "3.25": null,
+  "3.5": null,
+  "3.75": {
+   "mount_range_deg": [
+    49.0,
+    49.5
+   ],
+   "R_range_m": [
+    7.0,
+    7.0
+   ]
+  },
+  "4": {
+   "mount_range_deg": [
+    49.0,
+    51.0
+   ],
+   "R_range_m": [
+    7.0,
+    7.5
+   ]
+  }
+ }
+}

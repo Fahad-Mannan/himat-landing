@@ -1,0 +1,80 @@
+{
+ "label": "field",
+ "touchdown": {
+  "n_command": 16,
+  "n_taped": 7,
+  "n_override": 2,
+  "n_autonomous": 14,
+  "n_all": 16
+ },
+ "table_rows": 16,
+ "passes_table_rows": 20,
+ "passes_summary": {
+  "command": {
+   "n": 17,
+   "co_visible": 14,
+   "co_visible_ci95": [
+    0.57,
+    0.96
+   ],
+   "gaps_s": [
+    0.126,
+    0.199,
+    0.413
+   ],
+   "certificate_positive": 17,
+   "observed_below_certificate": 9,
+   "obs_minus_cert_min_med_max_m": [
+    -0.817,
+    -0.103,
+    0.417
+   ],
+   "obs_minus_projection_median_m": 0.017,
+   "abs_obs_minus_projection_median_m": 0.158,
+   "theta_eff_min_med_max_deg": [
+    46.75,
+    50.51,
+    53.06
+   ],
+   "h_first_down_min_med_max_m": [
+    3.539,
+    4.225,
+    5.533
+   ]
+  },
+  "observe": {
+   "n": 3,
+   "co_visible": 2,
+   "co_visible_ci95": [
+    0.09,
+    0.99
+   ],
+   "gaps_s": [
+    0.28
+   ],
+   "certificate_positive": 3,
+   "observed_below_certificate": 3,
+   "obs_minus_cert_min_med_max_m": [
+    -0.328,
+    -0.283,
+    -0.191
+   ],
+   "obs_minus_projection_median_m": -0.155,
+   "abs_obs_minus_projection_median_m": 0.198,
+   "theta_eff_min_med_max_deg": [
+    47.73,
+    48.38,
+    50.91
+   ],
+   "h_first_down_min_med_max_m": [
+    2.044,
+    2.518,
+    3.743
+   ]
+  }
+ },
+ "excluded_runs": [
+  "2026-11-30_F01_observe"
+ ],
+ "n_passes": 21
+}

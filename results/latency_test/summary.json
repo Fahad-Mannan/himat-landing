@@ -1,0 +1,88 @@
+{
+ "label": "ArduPilot-SITL",
+ "arms": {
+  "lat": {
+   "n": 10,
+   "decimate_logged": [
+    2.0
+   ],
+   "completed": 10,
+   "succ10": 9,
+   "succ30": 10,
+   "td_err_median_m": 0.0484,
+   "td_err_p90_m": 0.0808,
+   "paths_nominal": 10,
+   "front_latency_p50_ms_median_of_runs": 75.6,
+   "down_latency_p50_ms_median_of_runs": 120.8,
+   "front_id0_first_range_median_min_max_m": [
+    7.131,
+    6.514,
+    8.076
+   ],
+   "front_id0_margin_median_of_runs": 203.4,
+   "front_id0_margin_p5_min_of_runs": 202.8,
+   "front_id0_n_obs_median": 108.0,
+   "down_id1_first_range_median_min_max_m": [
+    4.3,
+    4.272,
+    4.329
+   ],
+   "down_id1_margin_median_of_runs": 196.3,
+   "down_id1_margin_p5_min_of_runs": 196.3,
+   "down_id1_n_obs_median": 256.0,
+   "down_id0_first_range_median_min_max_m": [
+    4.073,
+    4.06,
+    4.09
+   ],
+   "down_id0_margin_median_of_runs": 202.8,
+   "down_id0_margin_p5_min_of_runs": 202.8,
+   "down_id0_n_obs_median": 144.0
+  },
+  "nolat": {
+   "n": 10,
+   "decimate_logged": [
+    2.0
+   ],
+   "completed": 10,
+   "succ10": 9,
+   "succ30": 10,
+   "td_err_median_m": 0.043,
+   "td_err_p90_m": 0.0745,
+   "paths_nominal": 9,
+   "front_latency_p50_ms_median_of_runs": 27.8,
+   "down_latency_p50_ms_median_of_runs": 25.2,
+   "front_id0_first_range_median_min_max_m": [
+    7.13,
+    6.552,
+    8.089
+   ],
+   "front_id0_margin_median_of_runs": 203.4,
+   "front_id0_margin_p5_min_of_runs": 202.8,
+   "front_id0_n_obs_median": 106.5,
+   "down_id1_first_range_median_min_max_m": [
+    4.295,
+    4.246,
+    4.327
+   ],
+   "down_id1_margin_median_of_runs": 196.3,
+   "down_id1_margin_p5_min_of_runs": 196.3,
+   "down_id1_n_obs_median": 263.5,
+   "down_id0_first_range_median_min_max_m": [
+    4.077,
+    4.064,
+    4.103
+   ],
+   "down_id0_margin_median_of_runs": 202.8,
+   "down_id0_margin_p5_min_of_runs": 202.8,
+   "down_id0_n_obs_median": 155.5
+  }
+ },
+ "paired": {
+  "n": 10,
+  "td_err_lat_minus_nolat_median_m": -0.0001,
+  "lat_better": 5,
+  "wilcoxon_p": 1.0,
+  "front_id0_first_range_lat_minus_nolat_median_m": -0.004
+ }
+}

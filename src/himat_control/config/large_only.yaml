@@ -1,0 +1,56 @@
+# Baseline large-tag-only (approved 2026-11-27): ID 1 ignored; HiMAT approach on ID 0, then ALIGN/DESCEND on
+# the ID 0 prediction (CV track + b, same relative construction) to h_land, then LAND.
+variant: large_only
+handoff: hard_switch
+handoff_params: {}
+params:
+  h_app: 4.0          # certified nominal 2026-11-27 (size-aware certificate)
+  v_app: 1.0
+  kp_xy: 0.8
+  kp_z: 0.8
+  v_z_max: 0.5
+  v_desc: 0.3
+  v_climb: 0.3
+  e_align: 0.10
+  t_align: 1.0
+  e_hold: 0.25
+  h_land: 0.8          # same for every method (0.4 until 2026-11-29; full landing tag in the down view, analysis/h_land_budget.py)
+  h_commit: 0.6
+  n_acq: 3
+  t_fresh: 0.5
+  t_hold_before_climb: 2.0
+  t_lost_landing_max: 15.0
+  t_lost_all_max: 20.0
+  t_search_max: 30.0
+  v_search: 0.3        # slow advance along the approach heading while searching
+  d_search_max: 4.0
+  t_global_max: 240.0
+  ema_alpha: 0.3       # tag yaw smoothing only
+  # drift handling, identical for every HiMAT variant (decision 2026-11-27): ALIGN/DESCEND error from
+  # the latest relative landing observation; constant-velocity local tracks + velocity feed-forward
+  cv_q_acc: 0.02
+  cv_sigma0: 0.02      # placeholder until Phase 3
+  cv_sigma_k: 0.01     # placeholder until Phase 3
+  cv_v0: 0.3
+  ff_enable: true
+  ff_max: 0.3
+  b_frame: tagframe    # tagframe (default) | enu; both predictions are logged every cycle
+  use_guidance: true
+  use_landing: false
+  handoff_cameras: [down]   # landing tag (ID 1) from the down camera only (decision 2026-11-27)
+  abort_mode: LAND
+  e_handover_large: 0.3
+  bridge_descend: true     # approved definition: the CV track (+ b) bridges once ID 0 leaves the views
+  t_bridge_max: 15.0
+  # approach speed profile + acceleration limit, identical in all HiMAT variants (decision 2026-11-27)
+  v_far: 1.75          # [m/s] at >= d_far from the guidance tag
+  v_near: 0.5          # [m/s] at <= d_near
+  d_far: 6.0
+  d_near: 1.5
+  a_max_xy: 0.5        # [m/s^2] slew limit (keeps pitch, i.e. effective front tilt, near the mount tilt)
+  # landing-tag-lost fallback: hold, then BACKOFF along the tag line until the front camera sees ID 0
+  backoff_margin_deg: 8.0
+  backoff_extra_m: 0.3
+  n_backoff_max: 3
+  t_backoff_max: 25.0
+  t_approach_stall: 6.0

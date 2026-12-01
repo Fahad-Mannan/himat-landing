@@ -1,0 +1,9 @@
+label,outcome,a,b,n_pairs,a_k,b_k,a_only,b_only,mcnemar_exact_p
+ArduPilot-SITL,success <= 0.30 m,hard_switch,plnd_a_high,30,28,16,12,0,0.0005
+ArduPilot-SITL,success <= 0.30 m,hard_switch,small_only,30,28,28,2,2,1.0
+ArduPilot-SITL,success <= 0.30 m,perception_aware,plnd_a_high,30,30,16,14,0,0.0001
+ArduPilot-SITL,success <= 0.30 m,perception_aware,small_only,30,30,28,2,0,0.5
+ArduPilot-SITL,big miss > 1.0 m,hard_switch,plnd_a_high,30,0,14,0,14,0.0001
+ArduPilot-SITL,big miss > 1.0 m,hard_switch,small_only,30,0,2,0,2,0.5
+ArduPilot-SITL,big miss > 1.0 m,perception_aware,plnd_a_high,30,0,14,0,14,0.0001
+ArduPilot-SITL,big miss > 1.0 m,perception_aware,small_only,30,0,2,0,2,0.5

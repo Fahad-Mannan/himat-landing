@@ -1,0 +1,17 @@
+label,gps,variant,baseline,metric,n_pairs,median_diff,variant_better_count,tie_count,wilcoxon_p
+ArduPilot-SITL,G0,perception_aware,hard_switch,touchdown_err_m,10,0.0038,1,0,0.0137
+ArduPilot-SITL,G0,perception_aware,hard_switch,land_entry_err_m,10,0.0061,1,0,0.0039
+ArduPilot-SITL,G0,perception_aware,hard_switch,final_segment_drift_m,10,-0.0002,5,0,0.5566
+ArduPilot-SITL,G0,perception_aware,hard_switch,time_to_land_from_core_s,10,0.612,0,0,0.002
+ArduPilot-SITL,G0,perception_aware,hard_switch,max_target_step_m_handoff,10,0.0007,5,0,0.4922
+ArduPilot-SITL,G0,perception_aware,hard_switch,max_target_rate_mps_handoff,10,0.009,5,0,0.4922
+ArduPilot-SITL,G0,perception_aware,hard_switch,setpoint_jump_m,10,0.0473,0,0,0.002
+ArduPilot-SITL,G0,perception_aware,hard_switch,n_lost_landing,10,0.0,0,10,1.0
+ArduPilot-SITL,G1,perception_aware,hard_switch,touchdown_err_m,10,-0.0103,8,0,0.3223
+ArduPilot-SITL,G1,perception_aware,hard_switch,land_entry_err_m,10,-0.0026,6,0,0.625
+ArduPilot-SITL,G1,perception_aware,hard_switch,final_segment_drift_m,10,-0.0046,7,0,0.2754
+ArduPilot-SITL,G1,perception_aware,hard_switch,time_to_land_from_core_s,10,0.5535,0,0,0.002
+ArduPilot-SITL,G1,perception_aware,hard_switch,max_target_step_m_handoff,10,-0.0041,6,0,0.5566
+ArduPilot-SITL,G1,perception_aware,hard_switch,max_target_rate_mps_handoff,10,-0.0854,6,0,0.6953
+ArduPilot-SITL,G1,perception_aware,hard_switch,setpoint_jump_m,10,0.1235,0,0,0.002
+ArduPilot-SITL,G1,perception_aware,hard_switch,n_lost_landing,10,0.0,0,10,1.0

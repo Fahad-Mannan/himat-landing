@@ -1,0 +1,33 @@
+{
+ "label": "field",
+ "args": {
+  "mav": "/dev/ttyAMA0,115200",
+  "source": "pi",
+  "world_dir": "field/pad/field_design",
+  "calib_down": null,
+  "calib_front": null,
+  "front_device": "auto",
+  "config": "src/himat_control/config/hard_switch.yaml",
+  "threads": 2,
+  "decimate": 2.0,
+  "no_refine_edges": false,
+  "sim_latency_ms_front": 0.0,
+  "sim_latency_ms_down": 0.0,
+  "det_rate_hz": 15.0,
+  "fps_down": 30.0,
+  "fps_front": 30.0,
+  "exposure_us": null,
+  "gz_clock_topic": "/clock",
+  "allow_commands": true,
+  "pilot_takeoff": true,
+  "sitl": false,
+  "stream_request": "fallback",
+  "stream_hz": null,
+  "tracked_descent": true,
+  "gcs_text": true,
+  "sim_z_offset": 0.0,
+  "max_s": 600.0,
+  "out": "~/himat_runs/2026-11-30_F10_cmd"
+ },
+ "time_local": "2026-11-30 16:50:05"
+}

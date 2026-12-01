@@ -1,0 +1,30 @@
+section,name,proposed,when,reason
+A_link,SR2_POSITION,25,tomorrow,LOCAL_POSITION_NED + GLOBAL_POSITION_INT to the Pi on TELEM2 (25 Hz fits 115200 baud with margin)
+A_link,SR2_EXTRA1,25,tomorrow,ATTITUDE to the Pi (image-time pose interpolation)
+B_modes,FLTMODE_CH,5,tomorrow,"enable the flight-mode switch (currently 0 = disabled); 5 = a free channel (RC5_OPTION 0): map a 3-position switch to CH5 on the FS-i6X, or use CH6 (also free) and set 6"
+B_modes,FLTMODE1,5,tomorrow,switch position 1 (PWM <= 1230): Loiter (take-off / abort)
+B_modes,FLTMODE2,5,tomorrow,between positions: Loiter
+B_modes,FLTMODE3,5,tomorrow,between positions: Loiter
+B_modes,FLTMODE4,4,tomorrow,switch middle (~1500): Guided (hand-over to the app)
+B_modes,FLTMODE5,4,tomorrow,between positions: Guided
+B_modes,FLTMODE6,9,tomorrow,switch position 3 (>= 1750): Land (already 9)
+L_later,SR2_EXT_STAT,2,later,SYS_STATUS / GPS_RAW_INT in the app log (not used by the app)
+L_later,PLND_CAM_POS_X,-0.02,later,PLND baseline flights: measured down-camera lever arm (FRD)
+L_later,PLND_CAM_POS_Y,-0.02,later,PLND baseline flights
+L_later,PLND_CAM_POS_Z,0.17,later,PLND baseline flights
+L_later,LOG_DISARMED,1,later,30-min static GPS log for tau (then back to 0)
+V_verify,SERIAL2_PROTOCOL,2,verify,MAVLink2 on TELEM2 (keep)
+V_verify,SERIAL2_BAUD,115,verify,115200 (keep: MQTT setup uses it)
+V_verify,SYSID_THISMAV,13,verify,the app reads it from the heartbeat
+V_verify,SYSID_ENFORCE,0,verify,commands from the companion (sys 245) accepted
+V_verify,FLTMODE_GCSBLOCK,0,verify,the app may request LAND over MAVLink
+V_verify,GUID_TIMEOUT,3,verify,vehicle stops 3 s after the last app setpoint
+V_verify,AHRS_EKF_TYPE,3,verify,EKF3 as in SITL
+V_verify,EK3_SRC1_POSXY,3,verify,GPS (flights with GPS on)
+V_verify,RNGFND1_TYPE,0,verify,no rangefinder (as SITL)
+V_verify,LAND_SPEED,50,verify,0.5 m/s final descent (as SITL)
+V_verify,LAND_ALT_LOW,1000,verify,as SITL
+V_verify,FENCE_ENABLE,1,verify,"fence on (circle 250 m, alt 40 m, action RTL-or-Land); no change"
+V_verify,FS_THR_ENABLE,1,verify,RC loss -> RTL (also from Guided: FS_OPTIONS bit 2 not set)
+V_verify,FS_EKF_ACTION,1,verify,EKF failsafe -> Land
+V_verify,ARMING_CHECK,1,verify,all pre-arm checks

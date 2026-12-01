@@ -1,0 +1,7 @@
+label,group,n,touchdown_k,touchdown_rate,touchdown_ci95,succ10_k,succ10_rate,succ10_ci95,succ30_k,succ30_rate,succ30_ci95,td_err_median_m,td_err_p90_m,td_err_max_m,td_err_n,err_h_land_median_m,time_to_land_median_s,covis_obs_median_s,covis_pred_median_s,theta_eff_median_deg,theta_eff_p5_min_deg,theta_eff_p95_max_deg,runs_with_backoff,aborts,det_processed_frac_min,git_commits,any_dirty
+ArduPilot-SITL,hard_switch/G2,30,30,1.0,"[0.884, 1.000]",20,0.6667,"[0.472, 0.827]",28,0.9333,"[0.779, 0.992]",0.0751,0.199,0.4375,30,0.0592,25.73,1.133,0.933,47.525,43.83,51.0,0,0,1.0,2ed4abac16,False
+ArduPilot-SITL,perception_aware/G2,30,30,1.0,"[0.884, 1.000]",22,0.7333,"[0.541, 0.877]",30,1.0,"[0.884, 1.000]",0.0627,0.1387,0.2304,30,0.0563,24.05,1.0,0.733,47.415,44.11,50.96,1,0,1.0,2ed4abac16,False
+ArduPilot-SITL,small_only/G2,30,30,1.0,"[0.884, 1.000]",18,0.6,"[0.406, 0.773]",28,0.9333,"[0.779, 0.992]",0.0806,0.2208,5.4798,30,0.076,33.85,0.6,0.3665,47.48,44.0,51.5,0,2,1.0,2ed4abac16,False
+ArduPilot-SITL,large_only/G2,30,30,1.0,"[0.884, 1.000]",2,0.0667,"[0.008, 0.221]",9,0.3,"[0.147, 0.494]",0.4628,1.5677,2.0179,30,0.4943,27.0,1.2,0.867,47.415,44.06,50.96,1,0,1.0,2ed4abac16,False
+ArduPilot-SITL,plnd_a/G2,30,30,1.0,"[0.884, 1.000]",5,0.1667,"[0.056, 0.347]",5,0.1667,"[0.056, 0.347]",2.4299,3.5313,4.1998,30,2.3938,14.425,0.0,0.0,47.42,37.15,64.33,0,0,1.0,2ed4abac16,False
+ArduPilot-SITL,plnd_a_high/G2,30,30,1.0,"[0.884, 1.000]",15,0.5,"[0.313, 0.687]",16,0.5333,"[0.343, 0.717]",0.1034,3.7231,4.0868,30,0.0686,24.005,0.2,0.133,47.48,37.26,63.4,0,0,1.0,2ed4abac16,False

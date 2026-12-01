@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>himat_bringup</name>
+  <version>0.1.0</version>
+  <description>HiMAT simulation bringup: launch files, ArduPilot param files, MAVROS config</description>
+  <maintainer email="himat-maintainer@example.com">Fahad Mannan</maintainer>
+  <license>BSD-3-Clause</license>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>mavros</exec_depend>
+  <exec_depend>mavros_extras</exec_depend>
+  <exec_depend>apriltag_ros</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>himat_perception</exec_depend>
+  <exec_depend>himat_control</exec_depend>
+  <exec_depend>himat_simtools</exec_depend>
+  <exec_depend>himat_baselines</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

@@ -1,0 +1,88 @@
+{
+ "label": "ArduPilot-SITL",
+ "world": "sim/generated/m1",
+ "manifest_config_sha256": "0b136ee69cb7bfe2cabb6b1f9637d7f202b3e25b1269ae229efc9b9edb7afda0",
+ "git_commit": "d311c1b75196e2d7acbf19d2d957eab26ea48211",
+ "leftovers_killed_before": 0,
+ "events": {
+  "connected_wall_s": 59.6,
+  "armed_wall_s": 63.6,
+  "route_done_wall_s": 122.4
+ },
+ "checks": {
+  "mavros_connected": true,
+  "local_position_available": true,
+  "armed_via_mavros": true,
+  "takeoff_accepted": true,
+  "takeoff_reached_alt_local": true,
+  "landed_disarmed": true,
+  "body_err_down/tag1_le_2pct": true,
+  "body_err_front/tag0_le_2pct": true,
+  "body_err_front/tag1_le_2pct": true,
+  "observations_received": true,
+  "clean_teardown": true
+ },
+ "leftovers_after_stop": 0,
+ "wall_s_total": 131.1,
+ "mavros_vs_gt": {
+  "origin_offset_world_minus_map_m": [
+   -0.0067,
+   -9.9917,
+   0.1909
+  ],
+  "local_pos_err_median_m": 0.0176,
+  "local_pos_err_p95_m": 0.0328,
+  "best_time_lag_s": 0.010000000000000175,
+  "note": "lag > 0: MAVROS stamps are earlier than ground truth by this amount"
+ },
+ "per_camera_tag": {
+  "down/tag1": {
+   "n": 1751,
+   "range_m_min_med_max": [
+    0.3,
+    2.2,
+    3.46
+   ],
+   "body_err_m_median": 0.0061,
+   "body_err_m_p95": 0.012,
+   "body_err_pct_range_median": 0.26,
+   "local_err_m_median": 0.022,
+   "local_err_m_p95": 0.0416,
+   "pose_extrapolated_frac": 0.012,
+   "pose_dt_s_median_abs": 0.005
+  },
+  "front/tag0": {
+   "n": 2115,
+   "range_m_min_med_max": [
+    1.88,
+    3.67,
+    12.32
+   ],
+   "body_err_m_median": 0.0055,
+   "body_err_m_p95": 0.0589,
+   "body_err_pct_range_median": 0.15,
+   "local_err_m_median": 0.0393,
+   "local_err_m_p95": 0.1524,
+   "pose_extrapolated_frac": 0.009,
+   "pose_dt_s_median_abs": 0.005
+  },
+  "front/tag1": {
+   "n": 488,
+   "range_m_min_med_max": [
+    3.54,
+    4.61,
+    8.33
+   ],
+   "body_err_m_median": 0.0324,
+   "body_err_m_p95": 0.056,
+   "body_err_pct_range_median": 0.67,
+   "local_err_m_median": 0.0441,
+   "local_err_m_p95": 0.0863,
+   "pose_extrapolated_frac": 0.012,
+   "pose_dt_s_median_abs": 0.005
+  }
+ },
+ "pass": true,
+ "raw_run_dir": "data/runs/m1_20261127_153414",
+ "script": "scripts/m1_validate.py"
+}

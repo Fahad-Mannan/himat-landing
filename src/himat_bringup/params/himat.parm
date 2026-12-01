@@ -1,0 +1,26 @@
+# HiMAT ArduPilot SITL parameters, loaded AFTER copter.parm and gazebo-iris.parm
+# (sim_vehicle.py --add-param-file). Names/values checked against Copter-4.6.3 source.
+# Simulation only.
+
+# gazebo-iris.parm enables the SITL_Gazebo precision-landing backend (PLND_TYPE=3); HiMAT does not
+# use it. The built-in PLND baseline uses himat_plnd.parm (PLND_TYPE=1, MAVLink) instead.
+PLND_ENABLED    0
+# The real drone has no rangefinder (decision 2026-11-27); gazebo-iris.parm adds an analog one.
+RNGFND1_TYPE    0
+
+# MAVLink stream rates on SERIAL0 (tcp:5760, used by MAVROS). Without MAVProxy nothing requests
+# streams, so set them here (Hz). POSITION = LOCAL_POSITION_NED + GLOBAL_POSITION_INT;
+# EXTRA1 = ATTITUDE (MAVROS local_position/pose orientation); 50 Hz for tight image-time interpolation.
+SR0_POSITION    50
+SR0_EXTRA1      50
+SR0_RAW_SENS    10
+SR0_EXT_STAT    5
+SR0_EXTRA2      5
+SR0_EXTRA3      5
+SR0_RC_CHAN     5
+
+# Navigate on EKF3 like the real drone. With ardupilot_gazebo's <no_time_sync>1</no_time_sync>, SITL's
+# JSON backend (libraries/SITL/SIM_JSON.cpp) changes the DEFAULT to AHRS_EKF_TYPE=10 (simulator truth),
+# which made M1/M2 (before 2026-11-27 12:10) fly on perfect state. Lock-step stays on, so SITL time still
+# follows Gazebo; an explicit value here overrides that default.
+AHRS_EKF_TYPE   3

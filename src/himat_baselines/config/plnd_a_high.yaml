@@ -1,0 +1,12 @@
+# PLND-A-high: as PLND-A but from 6 m (LAND_SPEED 0.5 m/s below LAND_ALT_LOW 10 m: 12 s descent).
+# Baseline A (main): GPS waypoint over the GPS-surveyed landing tag, then ArduPilot LAND with built-in
+# precision landing (PLND_TYPE=1; himat_plnd.parm), fed by plnd_bridge from the down camera (ID 1).
+variant: plnd_a_high
+mission: plnd_a
+extra_param_files: [himat_plnd.parm]
+plnd_transport: mavros_raw      # mavros_raw | mavlink_direct (SITL fallback)
+params:
+  h_app: 6.0                    # PLND-A-high: waypoint and LAND start at 6 m (decision 2026-11-27)
+  arrive_tol_m: 0.3             # EKF distance to the surveyed point before LAND
+  arrive_hold_s: 2.0
+  waypoint_timeout_s: 120.0

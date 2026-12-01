@@ -1,0 +1,12 @@
+# Overrides on top of mavros apm_config.yaml (loaded after it).
+/**:
+  ros__parameters:
+    use_sim_time: true
+/**/landing_target:
+  ros__parameters:
+    listen_lt: true        # baseline PLND: /mavros/landing_target/raw (BODY_FRD branch); ~/pose is ENU->NED only
+    tf.send: false
+/**/local_position:
+  ros__parameters:
+    frame_id: "map"
+    tf.send: false

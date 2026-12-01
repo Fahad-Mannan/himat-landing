@@ -1,0 +1,119 @@
+{
+ "label": "ArduPilot-SITL",
+ "world": "sim/generated/m1c",
+ "profile": "campaign",
+ "detector": {
+  "down": {
+   "decimate": 1.0,
+   "threads": 4
+  },
+  "front": {
+   "decimate": 1.0,
+   "threads": 4
+  }
+ },
+ "camera_rates_hz": {
+  "down": 15,
+  "front": 15
+ },
+ "manifest_config_sha256": "84f693f14b7bba46738558a8d0905b470db0e876fc1a63fef8cb04df0f610fbf",
+ "git_commit": "acc3abd57a34ab674aecb2e50641596a858c4313",
+ "leftovers_killed_before": 0,
+ "events": {
+  "connected_wall_s": 51.1,
+  "armed_wall_s": 52.2,
+  "route_done_wall_s": 111.8
+ },
+ "checks": {
+  "mavros_connected": true,
+  "local_position_available": true,
+  "armed_via_mavros": true,
+  "takeoff_accepted": true,
+  "takeoff_reached_alt_local": true,
+  "landed_disarmed": true,
+  "body_err_down/tag0_le_2pct": true,
+  "body_err_down/tag1_le_2pct": true,
+  "body_err_front/tag0_le_2pct": true,
+  "body_err_front/tag1_le_2pct": true,
+  "observations_received": true,
+  "clean_teardown": true
+ },
+ "leftovers_after_stop": 0,
+ "wall_s_total": 118.5,
+ "mavros_vs_gt": {
+  "origin_offset_world_minus_map_m": [
+   -0.0056,
+   -11.3386,
+   0.1915
+  ],
+  "local_pos_err_median_m": 0.0179,
+  "local_pos_err_p95_m": 0.0524,
+  "best_time_lag_s": 1.6653345369377348e-16,
+  "note": "lag > 0: MAVROS stamps are earlier than ground truth by this amount"
+ },
+ "per_camera_tag": {
+  "down/tag0": {
+   "n": 198,
+   "range_m_min_med_max": [
+    2.89,
+    3.21,
+    3.44
+   ],
+   "body_err_m_median": 0.003,
+   "body_err_m_p95": 0.0037,
+   "body_err_pct_range_median": 0.09,
+   "local_err_m_median": 0.0193,
+   "local_err_m_p95": 0.0502,
+   "pose_extrapolated_frac": 0.0,
+   "pose_dt_s_median_abs": 0.005
+  },
+  "down/tag1": {
+   "n": 472,
+   "range_m_min_med_max": [
+    0.41,
+    2.2,
+    3.43
+   ],
+   "body_err_m_median": 0.0062,
+   "body_err_m_p95": 0.012,
+   "body_err_pct_range_median": 0.26,
+   "local_err_m_median": 0.0243,
+   "local_err_m_p95": 0.0417,
+   "pose_extrapolated_frac": 0.0,
+   "pose_dt_s_median_abs": 0.005
+  },
+  "front/tag0": {
+   "n": 224,
+   "range_m_min_med_max": [
+    3.81,
+    7.13,
+    12.32
+   ],
+   "body_err_m_median": 0.0388,
+   "body_err_m_p95": 0.0855,
+   "body_err_pct_range_median": 0.54,
+   "local_err_m_median": 0.0719,
+   "local_err_m_p95": 0.2015,
+   "pose_extrapolated_frac": 0.0,
+   "pose_dt_s_median_abs": 0.005
+  },
+  "front/tag1": {
+   "n": 83,
+   "range_m_min_med_max": [
+    3.65,
+    4.24,
+    5.27
+   ],
+   "body_err_m_median": 0.0251,
+   "body_err_m_p95": 0.0481,
+   "body_err_pct_range_median": 0.59,
+   "local_err_m_median": 0.0564,
+   "local_err_m_p95": 0.0773,
+   "pose_extrapolated_frac": 0.0,
+   "pose_dt_s_median_abs": 0.005
+  }
+ },
+ "pass": true,
+ "raw_run_dir": "data/runs/m1_20261127_192319",
+ "script": "scripts/m1_validate.py"
+}

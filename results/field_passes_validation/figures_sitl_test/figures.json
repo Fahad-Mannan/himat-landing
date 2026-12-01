@@ -1,0 +1,11 @@
+{
+ "label": "ArduPilot-SITL",
+ "touchdown": {
+  "n_command": 20,
+  "n_taped": 20,
+  "n_override": 0,
+  "n_autonomous": 20
+ },
+ "table_rows": 20,
+ "n_passes": 23
+}

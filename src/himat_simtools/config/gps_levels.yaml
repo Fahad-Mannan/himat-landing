@@ -1,0 +1,5 @@
+# GPS error levels for SITL (approved 2026-11-27; see the project notes file, "GPS error model").
+# First-order Gauss-Markov per horizontal axis (sigma_h [m], tau [s]); optional step glitches.
+G0: {sigma_h: 0.0, tau: 60.0}                    # ideal: injector not started
+G1: {sigma_h: 0.45, tau: 60.0}                   # measured: Holybro M10, MQTT-flight logs (field)
+G2: {sigma_h: 1.5, tau: 30.0, glitch_m: 3.0, glitch_s: 10.0, glitch_every_s: 120.0}   # stress test

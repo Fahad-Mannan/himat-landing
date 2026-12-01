@@ -1,0 +1,71 @@
+# Label bench. ChArUco calibration on the Pi (Fahad, 2026-11-29), calibrate_on_pi.py, OpenCV 4.10, plumb_bob,
+# board on a monitor, measured square 35.25 mm (marker 25.85 mm), outliers > 3x median RMS dropped once.
+# Copied unchanged from data/calib/down_1456x1088/calib_down_1456x1088_k3fixed.yaml (raw images stay in data/calib/, git-ignored).
+label: bench
+camera: down
+width: 1456
+height: 1088
+K:
+- 1898.3938680373328
+- 0.0
+- 700.488156640797
+- 0.0
+- 1903.511126275967
+- 527.2235804109085
+- 0.0
+- 0.0
+- 1.0
+D:
+- -0.6261163344246656
+- 0.39326909837411583
+- 0.002737230315573931
+- 0.001982739925095465
+- 0.0
+distortion_model: plumb_bob
+rms_px: 0.7258
+n_images: 24
+dropped_outliers:
+- down_023.png
+- down_024.png
+- down_026.png
+per_image_rms_px:
+  down_000.png: 0.837
+  down_001.png: 0.484
+  down_002.png: 0.283
+  down_003.png: 0.306
+  down_004.png: 0.302
+  down_005.png: 0.341
+  down_006.png: 0.566
+  down_007.png: 0.291
+  down_008.png: 0.567
+  down_009.png: 0.426
+  down_010.png: 0.302
+  down_011.png: 0.324
+  down_012.png: 0.407
+  down_013.png: 0.516
+  down_014.png: 0.7
+  down_015.png: 0.851
+  down_016.png: 0.774
+  down_018.png: 1.177
+  down_019.png: 0.692
+  down_020.png: 1.104
+  down_021.png: 0.806
+  down_022.png: 1.25
+  down_025.png: 1.066
+  down_027.png: 0.602
+fov_pinhole_deg:
+  h: 41.96
+  v: 31.9
+  d: 51.1
+board:
+  squares:
+  - 8
+  - 6
+  square_mm: 35.25
+  marker_mm: 25.85
+  dictionary: DICT_5X5_100
+  legacy_pattern: false
+  shown_on: monitor
+nominal_fx_px: 1739.1
+opencv: 4.10.0
+fix_k3: true

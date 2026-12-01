@@ -1,0 +1,18 @@
+# M6 GPS-free mode (SITL only): tag external navigation via MAVLink VISION_POSITION_ESTIMATE (MAVROS vision_pose).
+# Loaded after himat.parm by configs with extra_param_files: [himat_extnav.parm]. Names checked against
+# Copter-4.6.3 (libraries/AP_VisualOdom/AP_VisualOdom.cpp, AP_NavEKF/AP_NavEKF_Source.cpp, SITL.cpp).
+# Source set 1 (boot): GPS as usual. Source set 2: external nav for horizontal position, baro height, compass
+# yaw, no velocity source. tag_ext_nav switches to set 2 with MAV_CMD_SET_EKF_SOURCE_SET once the tag map is
+# frozen; the GPS injector then sets SIM_GPS_DISABLE 1.
+VISO_TYPE        1
+VISO_DELAY_MS    30
+VISO_POS_M_NSE   0.10
+EK3_SRC2_POSXY   6
+EK3_SRC2_VELXY   0
+EK3_SRC2_POSZ    1
+EK3_SRC2_VELZ    0
+EK3_SRC2_YAW     1
+# Arming: with VISO_TYPE 1 the VisualOdometry pre-arm check (ARMING_CHECK bit 18) fails on the ground because no
+# tag is in view yet ("Arm: VisOdom: not healthy"; pilot 2026-11-28). Every other check stays on: bits 1-20
+# except 18 = 2^21 - 2 - 2^18. On the real drone this would be a parameter change (approval + backup rules).
+ARMING_CHECK     1835006

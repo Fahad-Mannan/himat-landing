@@ -1,0 +1,30 @@
+{
+ "label": "theory (size-aware certificate; sim placeholder detection limits)",
+ "n_grid": 2730,
+ "n_feasible": 15,
+ "by_h": {
+  "3": null,
+  "3.25": null,
+  "3.5": null,
+  "3.75": {
+   "mount_range_deg": [
+    46.5,
+    47.5
+   ],
+   "R_range_m": [
+    8.0,
+    8.5
+   ]
+  },
+  "4": {
+   "mount_range_deg": [
+    46.5,
+    49.0
+   ],
+   "R_range_m": [
+    8.0,
+    9.0
+   ]
+  }
+ }
+}

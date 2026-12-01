@@ -1,0 +1,11 @@
+# M3 paired comparison seeds (hard switch vs perception-aware, G0 and G1)
+201
+202
+203
+204
+205
+206
+207
+208
+209
+210

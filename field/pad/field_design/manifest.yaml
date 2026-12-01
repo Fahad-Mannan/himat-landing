@@ -1,0 +1,475 @@
+generator_version: 0.1.0
+generated_utc: '2026-11-30T06:33:17+00:00'
+git_commit: c8b001b48f778b087655ceb838b651a001649969
+git_dirty: false
+result_label: ArduPilot-SITL
+world_name: himat_field_design
+overrides:
+- spawn.rest_height_m=0.22
+- cameras.front.mount_xyz_m=[0.18, 0.0, -0.095]
+- cameras.front.tilt_deg=49.0
+- detector.down.decimate=2.0
+- detector.down.threads=2
+- detector.front.decimate=2.0
+- detector.front.threads=2
+- tags.landing.black_edge_m=0.178
+- profile=campaign
+config_sha256: 1e330e3e4e69e9215e1d9643b0756fdd05ca172966f5d90c649fc3294ca21e2f
+config:
+  name: field_design
+  profile: campaign
+  render_profiles:
+    full:
+      down:
+        width: 1456
+        height: 1088
+        rate_hz: 60
+      front:
+        width: 1920
+        height: 1200
+        rate_hz: 50
+    batch:
+      down:
+        width: 1456
+        height: 1088
+        rate_hz: 20
+      front:
+        width: 960
+        height: 600
+        rate_hz: 20
+    campaign:
+      down:
+        width: 1456
+        height: 1088
+        rate_hz: 15
+      front:
+        width: 960
+        height: 600
+        rate_hz: 15
+  detector:
+    down:
+      decimate: 2.0
+      threads: 2
+    front:
+      decimate: 2.0
+      threads: 2
+  cameras:
+    down:
+      hardware: Arducam B0445, Sony IMX296 colour global shutter, CSI
+      native_px:
+      - 1456
+      - 1088
+      pixel_pitch_um: 3.45
+      focal_length_mm: 6.0
+      datasheet_fov_deg:
+        d: 55
+        h: 45
+        v: 33
+      intrinsics_source: calibration
+      calibration_file: sim/config/calib/down_b0445_1456x1088.yaml
+      calibration_render: equivalent_pinhole
+      mount_xyz_m:
+      - -0.02
+      - 0.02
+      - -0.17
+      clip_m: &id001
+      - 0.05
+      - 100.0
+      noise_stddev: 0.0
+    front:
+      hardware: Arducam B0495, onsemi AR0234 colour global shutter, USB 3.0
+      native_px:
+      - 1920
+      - 1200
+      pixel_pitch_um: 3.0
+      focal_length_mm: 3.6
+      datasheet_fov_deg:
+        d: 95
+        h: 82
+        v: 66
+      intrinsics_source: calibration
+      calibration_file: sim/config/calib/front_b0495_960x600.yaml
+      calibration_render: equivalent_pinhole
+      mount_xyz_m:
+      - 0.18
+      - 0.0
+      - -0.095
+      tilt_deg: 49.0
+      clip_m: &id002
+      - 0.05
+      - 200.0
+      noise_stddev: 0.0
+  tags:
+    family: tag36h11
+    landing:
+      id: 1
+      black_edge_m: 0.178
+      white_border_m: 0.02
+      yaw_deg: 0.0
+    guidance:
+      id: 0
+      black_edge_m: 0.75
+      white_border_m: 0.075
+      yaw_deg: 0.0
+    offset_m: 0.65
+    lateral_offset_m: 0.0
+    texture_px_per_cell: 100
+    plate_height_m: 0.002
+    core_height_m: 0.004
+  approach:
+    heading_deg: 0.0
+    altitude_m: 4.0
+    start_distance_m: 6.35
+  spawn:
+    ground_z_m: 0.195
+    rest_height_m: 0.22
+    offset_max_m: 0.0
+    yaw_max_deg: 0.0
+    seed: 0
+    pose_override: null
+  imu:
+    noise: true
+    gyro_density_dps_rthz: 0.0038
+    accel_density_ug_rthz: 70.0
+    rate_hz: 1000.0
+  vehicle:
+    name: himat_quad
+    static: false
+    camera_link_mass_kg: 0.02
+  ground_truth:
+    rate_hz: 100
+    topic: /himat/ground_truth/odom
+  touchdown:
+    z_ground_m: 0.195
+    z_tol_m: 0.05
+    vz_tol_mps: 0.15
+    hold_s: 0.5
+    airborne_z_m: 0.5
+  world:
+    ground_size_m: 200.0
+    ground_rgb:
+    - 0.45
+    - 0.45
+    - 0.45
+    ambient: 0.6
+    sun_elevation_deg: 60.0
+    sun_azimuth_deg: 135.0
+    sun_intensity: 0.9
+    cast_shadows: true
+    physics_step_s: 0.001
+    spherical_coordinates:
+      lat_deg: -35.363262
+      lon_deg: 149.165237
+      elevation_m: 584.0
+  sweep_ranges:
+    tags.offset_m:
+    - 0.6
+    - 4.0
+    approach.altitude_m:
+    - 2.0
+    - 6.0
+    cameras.front.tilt_deg:
+    - 10.0
+    - 55.0
+derived:
+  tags:
+  - role: landing
+    id: 1
+    black_edge_m: 0.178
+    white_border_m: 0.02
+    printed_m: 0.218
+    cell_m: 0.02225
+    border_in_cells: 0.8989
+    model_name: tag36h11_id1_landing
+    texture: textures/tag36h11_id1.png
+    plate_height_m: 0.006
+    core_height_m: 0.008
+    pose:
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+  - role: guidance
+    id: 0
+    black_edge_m: 0.75
+    white_border_m: 0.075
+    printed_m: 0.9
+    cell_m: 0.09375
+    border_in_cells: 0.8
+    model_name: tag36h11_id0_guidance
+    texture: textures/tag36h11_id0.png
+    plate_height_m: 0.002
+    core_height_m: 0.004
+    pose:
+    - 0.0
+    - 0.65
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+  spawn_pose:
+  - 0.0
+  - -6.35
+  - 0.195
+  - 0.0
+  - 0.0
+  - 1.570796327
+  spawn_random:
+    dx: 0.0
+    dy: 0.0
+    dyaw_deg: 0.0
+  approach_yaw_enu_rad: 1.570796327
+  approach_unit_enu:
+  - 0.0
+  - 1.0
+  tag_separation_m: 0.65
+  tags_overlap_possible: true
+  tags_overlap: false
+  feasibility:
+    inputs:
+      h_m: 4.0
+      beta_d_deg: 23.098
+      alpha_f_deg: 49.429
+      theta_deg: 49.0
+      L_par_m: -0.65
+      R_acq_m: 7.0
+      offset_m: 0.65
+    overlap_margin_m: 1.1874
+    theta_min_deg: 34.788
+    theta_max_deg: 54.459
+    tilt_window_nonempty: true
+    tilt_in_window: true
+    guidance_depression_over_landing_deg: 80.77
+    front_view_band_deg:
+    - 24.285
+    - 73.715
+    guidance_in_front_view_over_landing: false
+    full_tag:
+      overlap_margin_full_tag_m: 0.4893
+      theta_min_full_tag_deg: 42.689
+      theta_max_full_tag_deg: 54.004
+      inputs:
+        s_landing_m: 0.178
+        s_guidance_m: 0.75
+        x_down_m: -0.02
+        z_down_m: -0.17
+        x_front_m: 0.18
+        z_front_m: -0.095
+        beta_d_deg: 23.9787
+        alpha_near_deg: 23.9155
+        alpha_far_deg: 25.5136
+  sun_dir:
+  - -0.353553
+  - 0.353553
+  - -0.866025
+  imu_noise:
+    gyro_sigma_rad_s: 0.001483016443219709
+    accel_sigma_m_s2: 0.015349835222083818
+    rate_hz: 1000.0
+  cameras:
+    down:
+      name: down
+      hardware: Arducam B0445, Sony IMX296 colour global shutter, CSI
+      width: 1456
+      height: 1088
+      rate_hz: 15
+      fx: 1706.474607
+      fy: 1801.050704
+      cx: 696.488735
+      cy: 526.872596
+      hfov_deg: 46.195656
+      vfov_deg: 33.610976
+      dfov_deg: 55.183273
+      hfov_rad: 0.806266299
+      mount_xyz_m:
+      - -0.02
+      - 0.02
+      - -0.17
+      tilt_deg: null
+      gz_rpy:
+      - 0.0
+      - 1.570796327
+      - 1.570796327
+      R_body_optical:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - -1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - -1.0
+      q_body_optical_xyzw:
+      - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+      clip_m: *id001
+      noise_stddev: 0.0
+      intrinsics_source: calibration sim/config/calib/down_b0445_1456x1088.yaml (render equivalent_pinhole)
+      D:
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      topic: /himat/down/image
+      camera_info_topic: /himat/down/camera_info
+      frame_id: down_camera_optical
+      half_deg_true:
+        left: 22.217
+        right: 23.9787
+        top: 16.3208
+        bottom: 17.2902
+      calibration:
+        calib_K:
+        - 1898.3938680373328
+        - 0.0
+        - 700.488156640797
+        - 0.0
+        - 1903.511126275967
+        - 527.2235804109085
+        - 0.0
+        - 0.0
+        - 1.0
+        calib_D:
+        - -0.6261163344246656
+        - 0.39326909837411583
+        - 0.002737230315573931
+        - 0.001982739925095465
+        - 0.0
+        pinhole_of_K_fov_deg:
+          h: 41.95508497887102
+          v: 31.89651930537449
+        render: equivalent_pinhole
+    front:
+      name: front
+      hardware: Arducam B0495, onsemi AR0234 colour global shutter, USB 3.0
+      width: 960
+      height: 600
+      rate_hz: 15
+      fx: 635.586361
+      fy: 651.658364
+      cx: 476.090021
+      cy: 310.514383
+      hfov_deg: 74.11979
+      vfov_deg: 49.429016
+      dfov_deg: 82.978731
+      hfov_rad: 1.29363437
+      mount_xyz_m:
+      - 0.18
+      - 0.0
+      - -0.095
+      tilt_deg: 49.0
+      gz_rpy:
+      - 0.0
+      - 0.855211333
+      - 0.0
+      R_body_optical:
+      - - 0.0
+        - -0.75470958
+        - 0.656059029
+      - - -1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - -0.656059029
+        - -0.75470958
+      q_body_optical_xyzw:
+      - 0.662327257
+      - -0.662327257
+      - 0.247634014
+      - -0.247634014
+      clip_m: *id002
+      noise_stddev: 0.0
+      intrinsics_source: calibration sim/config/calib/front_b0495_960x600.yaml (render equivalent_pinhole)
+      D:
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      topic: /himat/front/image
+      camera_info_topic: /himat/front/camera_info
+      frame_id: front_camera_optical
+      half_deg_true:
+        left: 36.8641
+        right: 37.2556
+        top: 25.5136
+        bottom: 23.9155
+      calibration:
+        calib_K:
+        - 657.8957149097474
+        - 0.0
+        - 477.10502196569104
+        - 0.0
+        - 658.6159364250474
+        - 310.10494141244567
+        - 0.0
+        - 0.0
+        - 1.0
+        calib_D:
+        - -0.044333570139719544
+        - -0.02255877243382792
+        - 0.0003612951794571305
+        - -0.0006274524964942214
+        - -0.006779134692912835
+        pinhole_of_K_fov_deg:
+          h: 72.2284276974601
+          v: 48.96931289235774
+        render: equivalent_pinhole
+notes:
+  front_camera_fov: 'Front camera (B0495, AR0234, 3.6 mm lens, 3.0 um pixels): the datasheet FOV 95 D x 82 H x 66
+    V deg cannot come from a 3.6 mm pinhole on the 5.76 x 3.60 mm sensor, which gives 86.6 D x 77.3 H x 53.1 V deg
+    (fx = 1200 px at 1920x1200). The sim uses the pinhole values until checkerboard calibration. The down camera
+    (B0445) datasheet 45 H x 33 V deg agrees with its pinhole 45.0 x 34.5 deg.'
+  fov_datasheet_vs_pinhole:
+    down:
+      h:
+        datasheet_deg: 45
+        pinhole_deg: 46.2
+        diff_deg: -1.2
+      v:
+        datasheet_deg: 33
+        pinhole_deg: 33.61
+        diff_deg: -0.61
+      d:
+        datasheet_deg: 55
+        pinhole_deg: 55.18
+        diff_deg: -0.18
+    front:
+      h:
+        datasheet_deg: 82
+        pinhole_deg: 74.12
+        diff_deg: 7.88
+      v:
+        datasheet_deg: 66
+        pinhole_deg: 49.43
+        diff_deg: 16.57
+      d:
+        datasheet_deg: 95
+        pinhole_deg: 82.98
+        diff_deg: 12.02
+  tag_source: AprilRobotics/apriltag-imgs @ f3fd9a7 (sim/assets/tag36h11/SOURCE.md)
+  texture_yaw_rad: 0.0
+  camera_lever_arms: PLACEHOLDER values, to be measured on the airframe
+  feasibility: geometry-only check of the handoff formulas in the project notes file; assumptions listed in sim/config/default.yaml
+    (feasibility:)
+warnings:
+- 'feasibility: guidance tag NOT in front view when over the landing tag'
+files_sha256:
+  apriltag_down.yaml: bb82ad35d0df4c0104eb24c6b51657a64026d4a06dcedf79ce652ee86c2c7092
+  apriltag_front.yaml: a8ccc572a0a921d6df4fdf32fee16bcda49dd7db0581df11f263fcbd8265fbd9
+  cameras.yaml: a54f9ef2d0e0b137dafdd3c1d1a8ea3f7579502818493f345afb5882849aa7ad
+  gz_bridge.yaml: 217091a8c0dbb9d0a2857a112b547ec3ce1da7f68736dab33d8850cab5a88b15
+  layout.yaml: abda2a0124f4a133cd121526a5e34c787b31e17dd9541de7c4858745b24e7619
+  models/himat_quad/model.config: 1db7410457a12f659d5b4869bc7e55da7aacbb57023fe633d19dcb51035ddb04
+  models/himat_quad/model.sdf: bb5d801a7945e8cd9d0490a21820ab337457b6d528ef1e89d043c7be65e05b81
+  models/iris_with_standoffs_himat/model.config: 531e5e2125647da5fb9ef9309d9a1b18025a026c7f1c042c70080277ca841686
+  models/iris_with_standoffs_himat/model.sdf: 431bebfff3a693a4f9bfbcae7d8279e669775a2f2b520fcb638fb8a016de3a39
+  textures/tag36h11_id0.png: 9c18e82153bac46f44b10b11574207d654c11804c66ba1b72618986421dca753
+  textures/tag36h11_id1.png: 5e176cd691f85bae534be77ce6e8307becd0f56a15aea155779d261a94170caf
+  world.sdf: 8daff7d8a414ffdeb525cb33b15ba0bf7c7f22b9b893e9cd47e250328fc30146

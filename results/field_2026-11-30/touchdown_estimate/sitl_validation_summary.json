@@ -1,0 +1,42 @@
+{
+ "label": "ArduPilot-SITL",
+ "estimator": "analysis/field_touchdown_estimate.py (primary, not drift-corrected)",
+ "by_gps_level": {
+  "G1": {
+   "n": 50,
+   "batches": [
+    "fa_dec2_G1",
+    "fa_lat0_G1",
+    "fa_lat_G1",
+    "off_0",
+    "off_10.2"
+   ],
+   "abs_err_median_m": 0.059,
+   "abs_err_p90_m": 0.131,
+   "abs_err_max_m": 0.203,
+   "within_1sigma": "35/50",
+   "within_2sigma": "46/50",
+   "sigma_median_m": 0.073,
+   "gt_median_m": 0.047,
+   "est_median_m": 0.047,
+   "same_side_of_0.10m": "41/50",
+   "blind_median_s": 0.92
+  },
+  "G2": {
+   "n": 10,
+   "batches": [
+    "fa_td_G2"
+   ],
+   "abs_err_median_m": 0.111,
+   "abs_err_p90_m": 0.305,
+   "abs_err_max_m": 0.573,
+   "within_1sigma": "6/10",
+   "within_2sigma": "10/10",
+   "sigma_median_m": 0.132,
+   "gt_median_m": 0.077,
+   "est_median_m": 0.115,
+   "same_side_of_0.10m": "5/10",
+   "blind_median_s": 0.84
+  }
+ }
+}

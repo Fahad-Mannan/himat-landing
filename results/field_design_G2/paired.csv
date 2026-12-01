@@ -1,0 +1,16 @@
+label,a,b,n_pairs,n_err_pairs,td_err_median_diff_a_minus_b_m,a_better_seeds,b_better_seeds,wilcoxon_p,succ10_a_only,succ10_b_only,mcnemar_exact_p
+ArduPilot-SITL,hard_switch,perception_aware,30,30,-0.0167,18,12,0.0732,4,3,1.0
+ArduPilot-SITL,hard_switch,small_only,30,30,-0.0383,18,12,0.0277,8,6,0.7905
+ArduPilot-SITL,hard_switch,large_only,30,30,-0.2512,27,3,0.0,8,0,0.0078
+ArduPilot-SITL,hard_switch,plnd_a,30,30,-2.2873,26,4,0.0,9,3,0.146
+ArduPilot-SITL,hard_switch,plnd_a_high,30,30,-0.048,16,14,0.0262,7,11,0.4807
+ArduPilot-SITL,perception_aware,small_only,30,30,-0.0237,17,13,0.4161,7,6,1.0
+ArduPilot-SITL,perception_aware,large_only,30,30,-0.2183,28,2,0.0,8,1,0.0391
+ArduPilot-SITL,perception_aware,plnd_a,30,30,-2.192,26,4,0.0,7,2,0.1797
+ArduPilot-SITL,perception_aware,plnd_a_high,30,30,-0.0414,16,14,0.0327,4,9,0.2668
+ArduPilot-SITL,small_only,large_only,30,30,-0.2356,24,6,0.0007,7,1,0.0703
+ArduPilot-SITL,small_only,plnd_a,30,30,-2.2167,25,5,0.0,7,3,0.3438
+ArduPilot-SITL,small_only,plnd_a_high,30,30,-0.0695,16,14,0.0523,3,9,0.146
+ArduPilot-SITL,large_only,plnd_a,30,30,-1.832,24,6,0.0,1,3,0.625
+ArduPilot-SITL,large_only,plnd_a_high,30,30,0.0094,15,15,0.0841,0,12,0.0005
+ArduPilot-SITL,plnd_a,plnd_a_high,30,30,0.6612,6,24,0.0002,0,10,0.002

@@ -1,0 +1,5 @@
+{
+ "batch_csv": "data/batches/m4_plnda_g0g1/batch.csv",
+ "script": "analysis/compare_paired.py",
+ "baseline": "plnd_a"
+}

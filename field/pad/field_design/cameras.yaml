@@ -1,0 +1,184 @@
+down:
+  hardware: Arducam B0445, Sony IMX296 colour global shutter, CSI
+  frame_id: down_camera_optical
+  parent_frame: base_link
+  image_topic: /himat/down/image
+  camera_info_topic: /himat/down/camera_info
+  width: 1456
+  height: 1088
+  rate_hz: 15
+  K:
+  - 1706.474607
+  - 0.0
+  - 696.488735
+  - 0.0
+  - 1801.050704
+  - 526.872596
+  - 0.0
+  - 0.0
+  - 1.0
+  D_plumb_bob:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  intrinsics_source: calibration sim/config/calib/down_b0445_1456x1088.yaml (render
+    equivalent_pinhole)
+  fov_pinhole_deg:
+    h: 46.195656
+    v: 33.610976
+    d: 55.183273
+  half_deg_true:
+    left: 22.217
+    right: 23.9787
+    top: 16.3208
+    bottom: 17.2902
+  real_lens:
+    calib_K:
+    - 1898.3938680373328
+    - 0.0
+    - 700.488156640797
+    - 0.0
+    - 1903.511126275967
+    - 527.2235804109085
+    - 0.0
+    - 0.0
+    - 1.0
+    calib_D:
+    - -0.6261163344246656
+    - 0.39326909837411583
+    - 0.002737230315573931
+    - 0.001982739925095465
+    - 0.0
+    pinhole_of_K_fov_deg:
+      h: 41.95508497887102
+      v: 31.89651930537449
+    render: equivalent_pinhole
+  fov_datasheet_vs_pinhole:
+    h:
+      datasheet_deg: 45
+      pinhole_deg: 46.2
+      diff_deg: -1.2
+    v:
+      datasheet_deg: 33
+      pinhole_deg: 33.61
+      diff_deg: -0.61
+    d:
+      datasheet_deg: 55
+      pinhole_deg: 55.18
+      diff_deg: -0.18
+  T_body_optical:
+    xyz_m:
+    - -0.02
+    - 0.02
+    - -0.17
+    q_xyzw:
+    - 1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    R:
+    - - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+    lever_arm_status: PLACEHOLDER
+  tilt_deg: null
+front:
+  hardware: Arducam B0495, onsemi AR0234 colour global shutter, USB 3.0
+  frame_id: front_camera_optical
+  parent_frame: base_link
+  image_topic: /himat/front/image
+  camera_info_topic: /himat/front/camera_info
+  width: 960
+  height: 600
+  rate_hz: 15
+  K:
+  - 635.586361
+  - 0.0
+  - 476.090021
+  - 0.0
+  - 651.658364
+  - 310.514383
+  - 0.0
+  - 0.0
+  - 1.0
+  D_plumb_bob:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  intrinsics_source: calibration sim/config/calib/front_b0495_960x600.yaml (render
+    equivalent_pinhole)
+  fov_pinhole_deg:
+    h: 74.11979
+    v: 49.429016
+    d: 82.978731
+  half_deg_true:
+    left: 36.8641
+    right: 37.2556
+    top: 25.5136
+    bottom: 23.9155
+  real_lens:
+    calib_K:
+    - 657.8957149097474
+    - 0.0
+    - 477.10502196569104
+    - 0.0
+    - 658.6159364250474
+    - 310.10494141244567
+    - 0.0
+    - 0.0
+    - 1.0
+    calib_D:
+    - -0.044333570139719544
+    - -0.02255877243382792
+    - 0.0003612951794571305
+    - -0.0006274524964942214
+    - -0.006779134692912835
+    pinhole_of_K_fov_deg:
+      h: 72.2284276974601
+      v: 48.96931289235774
+    render: equivalent_pinhole
+  fov_datasheet_vs_pinhole:
+    h:
+      datasheet_deg: 82
+      pinhole_deg: 74.12
+      diff_deg: 7.88
+    v:
+      datasheet_deg: 66
+      pinhole_deg: 49.43
+      diff_deg: 16.57
+    d:
+      datasheet_deg: 95
+      pinhole_deg: 82.98
+      diff_deg: 12.02
+  T_body_optical:
+    xyz_m:
+    - 0.18
+    - 0.0
+    - -0.095
+    q_xyzw:
+    - 0.662327257
+    - -0.662327257
+    - 0.247634014
+    - -0.247634014
+    R:
+    - - 0.0
+      - -0.75470958
+      - 0.656059029
+    - - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -0.656059029
+      - -0.75470958
+    lever_arm_status: PLACEHOLDER
+  tilt_deg: 49.0

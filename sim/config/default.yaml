@@ -1,0 +1,157 @@
+# HiMAT world-generator configuration (defaults).
+# Override any key on the command line:  --set approach.altitude_m=4.0
+# World frame is Gazebo ENU (x east, y north, z up); ardupilot_gazebo maps it to NED.
+# The landing tag (ID 1) centre is the world origin.
+
+name: default
+profile: full                 # full | batch  (see render_profiles)
+
+render_profiles:
+  full:                       # detection checks against theory: native sensor resolutions
+    down:  {width: 1456, height: 1088, rate_hz: 60}
+    front: {width: 1920, height: 1200, rate_hz: 50}
+  batch:                      # Monte Carlo batches: front in its real 960x600 (2x2 binned) mode.
+    # 20 Hz = PLACEHOLDER until Raspberry Pi 4 AprilTag throughput is measured.
+    down:  {width: 1456, height: 1088, rate_hz: 20}
+    front: {width: 960,  height: 600,  rate_hz: 20}
+  campaign:                   # main campaign (decision 2026-11-27): FIXED detection rate, logged per run.
+    # Both detectors must process every frame (checked per run: processed_frac). 15 Hz = PLACEHOLDER
+    # until the Raspberry Pi 4 bench rate replaces it. Front in its real 960x600 binned mode.
+    down:  {width: 1456, height: 1088, rate_hz: 15}
+    front: {width: 960,  height: 600,  rate_hz: 15}
+
+# apriltag_ros detector settings per camera (written to apriltag_{cam}.yaml)
+detector:
+  down:  {decimate: 1.0, threads: 4}
+  front: {decimate: 1.0, threads: 4}
+
+cameras:
+  down:
+    hardware: "Arducam B0445, Sony IMX296 colour global shutter, CSI"
+    # Measured on the Pi 2026-11-27 (libcamera v0.7.1): sensor imx296, native 1456x1088 SRGGB10, 60.38 fps;
+    # indoor auto-exposure ~2.0-2.8 ms. Campaign runs up to commit d25154b used 1440x1080 (beta_d 22.49 deg).
+    native_px: [1456, 1088]   # full sensor readout; pixel pitch refers to this
+    pixel_pitch_um: 3.45
+    focal_length_mm: 6.0
+    datasheet_fov_deg: {d: 55, h: 45, v: 33}
+    # Calibrated 2026-11-29 (bench, ChArUco, 24 images, RMS 0.73 px, k3 fixed): fx 1898.4 fy 1903.5, cx 700.5
+    # cy 527.2, strong barrel D [-0.626, 0.393, ...]. Pinhole FOV of K 42.0 x 31.9 deg; TRUE edge angles (undistorted
+    # with K, D) left 22.22 / right 23.98 / top 16.32 / bottom 17.29 deg = 46.2 x 33.6 deg (datasheet 45 x 33).
+    intrinsics_source: calibration   # pinhole (f / pixel pitch) | calibration (calibration_file)
+    calibration_file: sim/config/calib/down_b0445_1456x1088.yaml
+    # Gazebo Harmonic (ogre2) cannot render Brown distortion: render a pinhole with the true edge angles
+    # (geometry.calibrated_intrinsics render="equivalent_pinhole"); real K, D go to cameras.yaml real_lens.
+    calibration_render: equivalent_pinhole
+    mount_xyz_m: [-0.02, 0.02, -0.17]  # MEASURED 2026-11-29 (Fahad, bench): base_link FLU, Pixhawk centre = base_link
+    # Image axes: long (1456 px) axis along body +x (direction of travel):
+    # image right = body +x, image down = body -y, optical axis = body -z.
+    clip_m: [0.05, 100.0]
+    noise_stddev: 0.0            # Gaussian pixel noise (0..1 intensity units); 0 = off
+  front:
+    hardware: "Arducam B0495, onsemi AR0234 colour global shutter, USB 3.0"
+    # Measured on the Pi 2026-11-27: USB3 5000M, YUYV only; 1920x1200 @ 50/30/15 fps and 960x600 @ 80/60/30/15 fps.
+    # Calibrated 2026-11-29 at 960x600 (bench, 30 images, RMS 0.64 px): fx 657.9 fy 658.6, cx 477.1 cy 310.1,
+    # D [-0.044, -0.023, ...]: 960x600 is BINNED (full FOV). True edge angles left 36.86 / right 37.26 / top 25.51 /
+    # bottom 23.92 deg = 74.1 x 49.4 deg (the 3.6 mm pinhole assumption gave 77.3 x 53.1).
+    native_px: [1920, 1200]
+    pixel_pitch_um: 3.0
+    focal_length_mm: 3.6
+    datasheet_fov_deg: {d: 95, h: 82, v: 66}
+    intrinsics_source: calibration
+    calibration_file: sim/config/calib/front_b0495_960x600.yaml
+    calibration_render: equivalent_pinhole
+    mount_xyz_m: [0.20, 0.0, -0.075]  # MEASURED 2026-11-29 (Fahad, bench): base_link FLU
+    tilt_deg: 49.0               # mount tilt below body x (pitch down). FIELD DESIGN 2026-11-29 (re-certified with the
+                                 # calibrated cameras; measured 49.0 deg on the drone, phone inclinometer, drone level).
+                                 # 47.5 deg = certified nominal 2026-11-27 (all earlier campaigns).
+    # Image axes: image right = body -y, optical axis pitched down by tilt_deg.
+    clip_m: [0.05, 200.0]
+    noise_stddev: 0.0
+
+tags:
+  family: tag36h11
+  # Measured on the printed tags (Fahad, 2026-11-26). black_edge = black-to-black edge length
+  # (= apriltag_ros `size`); white_border = white margin on every side; printed = black + 2*border.
+  landing:  {id: 1, black_edge_m: 0.169, white_border_m: 0.020, yaw_deg: 0.0}
+  guidance: {id: 0, black_edge_m: 0.750, white_border_m: 0.075, yaw_deg: 0.0}
+  # yaw_deg is relative to the approach heading: 0 = tag image "top" points along travel.
+  # Nominal layout (decision 2026-11-27): both tags on one pad, landing tag nearer the approaching drone,
+  # guidance tag 0.65 m beyond it (L_par = -0.65 m; ~0.10 m gap between the printed sheets).
+  # The earlier 2.0 m layout is the "comparison layout" (--set tags.offset_m=2.0).
+  offset_m: 0.65              # centre-to-centre: guidance tag BEYOND the landing tag along the approach
+  lateral_offset_m: 0.0       # + = left of travel
+  texture_px_per_cell: 100    # nearest-neighbour upscale of the 8x8-cell core
+  plate_height_m: 0.002       # white plate top above ground
+  core_height_m: 0.004        # black/white code layer above ground (avoids z-fighting)
+
+approach:
+  heading_deg: 0.0            # compass heading of travel (0 = north, 90 = east)
+  altitude_m: 4.0             # approach altitude above ground (certified nominal 2026-11-27)
+  start_distance_m: 6.35      # horizontal distance from start to landing-tag centre: R_start = 7.0 m to the guidance
+                              # tag (FIELD DESIGN 2026-11-29). Earlier: 7.35 (certified nominal 2026-11-27, R 8 m);
+                              # naive design 11.35; 2.0 m layout 10
+
+spawn:
+  ground_z_m: 0.195           # SIM model origin height when resting on the ground (iris_runway airframe geometry)
+  # Real drone: Pixhawk centre (base_link) 0.22 m above ground when landed (measured 2026-11-29). The sim airframe
+  # keeps its physical 0.195 m; layout.yaml vehicle_rest_height_m uses rest_height_m if set (field world: 0.22).
+  rest_height_m: null
+  offset_max_m: 0.0           # Monte Carlo: uniform random start offset radius
+  yaw_max_deg: 0.0            # Monte Carlo: uniform random yaw error +/-
+  seed: 0
+  pose_override: null         # [x, y, z, yaw_deg] ENU; used by static smoke tests
+
+imu:
+  # Gaussian white noise on the Gazebo IMU (1 kHz), from the ICM-45686 noise densities (3x ICM-45686 on the
+  # Holybro Pixhawk 6X, holybro.com/products/pixhawk-6x). Source: TDK product page
+  # invensense.tdk.com/products/motion-tracking/6-axis/icm-45686/ ("Gyroscope Noise: 3.8 mdps/rtHz",
+  # "Accelerometer Noise: 70 ug/rtHz"; datasheet DS-000577 v1.0 not machine-readable, conditions unverified).
+  # Per-sample sigma = density * sqrt(rate/2). Sensor floor only: no vibration, no turn-on bias (not in the
+  # fetched spec; EKF3 estimates bias). SITL's own INS layer still adds its small default floor/drift.
+  noise: true
+  gyro_density_dps_rthz: 0.0038
+  accel_density_ug_rthz: 70.0
+  rate_hz: 1000.0
+
+vehicle:
+  name: himat_quad
+  static: false               # true = world gravity off so the vehicle holds its spawn pose
+                              # (static smoke tests only; a nested <static> does not propagate
+                              # into the included iris model)
+  camera_link_mass_kg: 0.02
+
+ground_truth:
+  rate_hz: 100                # OdometryPublisher rate (world-frame pose + twist)
+  topic: /himat/ground_truth/odom
+
+touchdown:                    # see sim/himat_sim/touchdown.py
+  z_ground_m: 0.195           # model-origin z when on the ground (same as spawn.ground_z_m)
+  z_tol_m: 0.05
+  vz_tol_mps: 0.15
+  hold_s: 0.5
+  airborne_z_m: 0.5           # must first climb this far above z_ground before arming
+
+world:
+  ground_size_m: 200.0
+  ground_rgb: [0.45, 0.45, 0.45]
+  ambient: 0.6
+  sun_elevation_deg: 60.0
+  sun_azimuth_deg: 135.0      # compass direction the sun is IN (light travels away from it)
+  sun_intensity: 0.9
+  cast_shadows: true
+  physics_step_s: 0.001       # ArduPilotPlugin is tuned for 1 kHz
+  spherical_coordinates: {lat_deg: -35.363262, lon_deg: 149.165237, elevation_m: 584.0}
+
+# Approved sweep ranges (gen_world.py refuses values outside unless --allow-out-of-range).
+sweep_ranges:
+  tags.offset_m: [0.6, 4.0]     # >= 0.6 m: no physical overlap (nested tags = separate baseline)
+  approach.altitude_m: [2.0, 6.0]
+  cameras.front.tilt_deg: [10.0, 55.0]   # incl. outside the feasible window (sweeps)
+
+# Feasibility check (handoff formulas in the project notes file), inputs derived by the generator (confirmed 2026-11-26):
+#   beta_d  = down-camera half FOV along travel (long axis), 22.5 deg pinhole
+#   alpha_f = front-camera vertical FOV, 53.1 deg pinhole
+#   theta   = front mount tilt, vehicle pitch 0 (conservative)
+#   L_par   = SIGNED distance of the landing tag BEYOND the guidance tag along the approach direction
+#             (negative if the landing tag is nearer); default layout -> L_par = -offset_m = -2.0 m
+#   R_acq   = horizontal range from the start to the guidance tag (default 12 m)

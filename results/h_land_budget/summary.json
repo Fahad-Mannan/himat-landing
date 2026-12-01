@@ -1,0 +1,60 @@
+{
+ "label": "ArduPilot-SITL errors + bench lens",
+ "inputs": {
+  "a_long_deg": 22.217,
+  "a_short_deg": 16.321,
+  "tag_m": 0.169,
+  "yaw_err_deg": 5.0,
+  "r_tag_m": 0.0915,
+  "lever_xy_m": [
+   -0.02,
+   0.02
+  ],
+  "camera_below_base_link_m": 0.17,
+  "tag_thickness_m": 0.008
+ },
+ "by_level": {
+  "G1": {
+   "n_samples": 25496,
+   "n_runs": 130,
+   "horiz_err_p50_p95_m": [
+    0.0349,
+    0.076
+   ],
+   "h_cam_req_p50_p95_m": [
+    0.421,
+    0.583
+   ],
+   "h_land_base_link_m": 0.761,
+   "frac_full_tag_in_view_at_h_land": {
+    "0.40": 0.0,
+    "0.60": 0.508,
+    "0.70": 0.888,
+    "0.80": 0.976,
+    "0.90": 1.0,
+    "0.95": 1.0
+   }
+  },
+  "G2": {
+   "n_samples": 17392,
+   "n_runs": 88,
+   "horiz_err_p50_p95_m": [
+    0.0592,
+    0.1381
+   ],
+   "h_cam_req_p50_p95_m": [
+    0.47,
+    0.745
+   ],
+   "h_land_base_link_m": 0.923,
+   "frac_full_tag_in_view_at_h_land": {
+    "0.40": 0.0,
+    "0.60": 0.298,
+    "0.70": 0.667,
+    "0.80": 0.869,
+    "0.90": 0.945,
+    "0.95": 0.956
+   }
+  }
+ }
+}
