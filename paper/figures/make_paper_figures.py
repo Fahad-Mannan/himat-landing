@@ -96,7 +96,7 @@ def fig_geometry():
                 va="center", arrowprops=dict(arrowstyle="->", color=INK2, lw=0.8))
     ax.set_xlim(xv - 1.4, 3.2)
     ax.set_ylim(-0.6, h + 0.6)
-    ax.set_xlabel("along-track position relative to the landing-tag centre [m]")
+    ax.set_xlabel("along-track position relative to the landing-tag center [m]")
     ax.set_yticks([])
     ax.spines["left"].set_visible(False)
     save(fig, "fig_geometry")
