@@ -63,11 +63,14 @@ Run from the repository root. Float numbers follow the paper (numbered by first 
 | Table 12 simulation vs field; certificate values | `results/certified_field_design`, `results/field_2026-11-30` | `python analysis/certify_nominal.py --out results/certified_field_design` |
 | Entry window (Sec. V.C) | certificate code | `python analysis/entry_window.py --out results/entry_window_field_design` |
 | Holm family (Sec. VII.D) | `results/field_design_G1/paired.csv` | `results/holm_field_design_G1.csv` |
+| Holm sensitivity check over the six Table 6 McNemar tests (Sec. VII.C) | `results/tracked_descent_main/pairs.csv` | `results/holm_tracked_vs_blind_mcnemar.csv` |
+| PLND camera-offset sensitivity (Sec. VI) | per-run SITL summaries, ground truth and dataflash parameters (not released) | `python analysis/plnd_camera_offset.py --batches <batches dir> --out results/plnd_camera_offset_sensitivity` (outputs: `per_run.csv`, `summary.json`) |
 
 Some processing steps need inputs that are **not released**. Their processed outputs are in `results/`:
 - the autopilot dataflash logs (`.bin`), which contain GPS positions of the field site: clock alignment, the log-based
   touchdown estimate and EKF diagnostics;
-- the per-run SITL logs of the simulation batches: `analysis/gpsfree_touchdown_gap.py`, coverage logs.
+- the per-run SITL logs of the simulation batches: `analysis/gpsfree_touchdown_gap.py`, `analysis/plnd_camera_offset.py`,
+  coverage logs.
 
 Re-running the simulations (`scripts/run_batch.py` with `scripts/campaigns/*.yaml`) needs ROS 2 Jazzy, Gazebo
 Harmonic, ArduPilot SITL and ardupilot_gazebo as listed above. Runs are not bit-reproducible: same-seed repeats differed
@@ -75,8 +78,7 @@ by up to about 6 cm.
 
 ## Git tags
 
-This repository is a single release commit, tagged `paper-submit-candidate-2026-12-01`: the paper's submitted
-version. The paper's other tags (simulation batches, field code, field analysis) refer to commits of the development
+The latest release commit is tagged `paper-submit-candidate-2026-12-01`: the paper's submitted version. The paper's other tags (simulation batches, field code, field analysis) refer to commits of the development
 repository. `docs/TAGS.md` maps each one to its development commit.
 
 ## What is not included

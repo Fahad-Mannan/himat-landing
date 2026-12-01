@@ -1,12 +1,11 @@
 # Paper git tags and development commits
 
 The paper (Data Availability; Sec. V.J) refers to git tags and commits of the development repository. This release is
-a single commit built from the development tree at tag `paper-submit-candidate-2026-12-01`, minus the excluded files
-listed in README.md and with paths and addresses redacted. That tag is recreated here on the release commit.
+built from the development tree at tag `paper-submit-candidate-2026-12-01`, minus the excluded files listed in
+README.md and with paths and addresses redacted. That tag is recreated here on the latest release commit.
 
 The other tags point to earlier development states, whose code differs from this release. They are listed here so
-that each batch's code version can be identified, but they are not recreated, because a tag on this commit would point
-to different code. Each simulation run's summary records its development commit (`git_commit` in
+that each batch's code version can be identified, but they are not recreated, because a tag in this repository would point to different code. Each simulation run's summary records its development commit (`git_commit` in
 data/batches/*/batch.csv), and so do the results READMEs.
 
 | tag | development commit | date | code files changed since (src, field, sim, scripts, analysis, tests) | purpose |
@@ -16,7 +15,7 @@ data/batches/*/batch.csv), and so do the results READMEs.
 | `field-2026-11-30-morning` | 3d2b1a9 | 2026-11-30 | 23 | field: code on the Pi for the morning observe flights F01-F03 |
 | `paper-30pp-before-condense` | 9027443 | 2026-11-30 | 3 | Paper before condensing to ~20-22 pages |
 | `paper-candidate-2026-11-30` | db993b4 | 2026-11-30 | 2 | Paper: Sec. VI notes the preliminary PX4 SITL version (ArduPilot used throughout); Sec. VII.A states the initial 37 deg design story with existing numbers |
-| `paper-submit-candidate-2026-12-01` | 9a7d079 | 2026-12-01 | 0 | Paper: Data Availability points to the public release tag; tags and commits refer to the development repository (docs/TAGS.md, docs/A_PRIORI_PLANS.md) |
+| `paper-submit-candidate-2026-12-01` | 585c62a | 2026-12-01 | 0 | Paper: third review |
 | `posthoc-td-fixes-2026-11-29` | d4a46b0 | 2026-11-30 | 24 | POST-HOC (not pre-registered, not flown): tracked-descent guard and cap fixes + G2 re-run (branch posthoc-td-fixes) |
 | `sim-certified-G1-2026-11-27` | 4ffc2de | 2026-11-27 | 107 | ArduPilot-SITL: certified nominal G1 main batch, naive37 G1, tilt sweep (results/main_certified_G1, naive_vs_certified_G1, tilt_sweep_certified_G1) |
 | `sim-fieldapp-decimate-2026-11-29` | 6f65717 | 2026-11-29 | 34 | ArduPilot-SITL: decimate 2 vs 1 (results/decimate_test) |

@@ -1,0 +1,205 @@
+{
+ "label": "ArduPilot-SITL (post-review sensitivity check)",
+ "cells": [
+  {
+   "design": "earlier design, h_land 0.4 m",
+   "gps": "G1",
+   "variant": "plnd_a",
+   "n": 30,
+   "le_0.10_origin": 22,
+   "le_0.10_camera": 22,
+   "le_0.30_origin": 24,
+   "le_0.30_camera": 24,
+   "gt_1m_origin": 4,
+   "gt_1m_camera": 4,
+   "median_origin_m": 0.055773,
+   "cam_pos_xy_frd": [
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "land_ofs_xy": [
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "design": "earlier design, h_land 0.4 m",
+   "gps": "G1",
+   "variant": "plnd_a_high",
+   "n": 30,
+   "le_0.10_origin": 29,
+   "le_0.10_camera": 29,
+   "le_0.30_origin": 30,
+   "le_0.30_camera": 30,
+   "gt_1m_origin": 0,
+   "gt_1m_camera": 0,
+   "median_origin_m": 0.036325,
+   "cam_pos_xy_frd": [
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "land_ofs_xy": [
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "design": "earlier design, h_land 0.4 m",
+   "gps": "G2",
+   "variant": "plnd_a",
+   "n": 30,
+   "le_0.10_origin": 5,
+   "le_0.10_camera": 5,
+   "le_0.30_origin": 5,
+   "le_0.30_camera": 5,
+   "gt_1m_origin": 25,
+   "gt_1m_camera": 25,
+   "median_origin_m": 2.480285,
+   "cam_pos_xy_frd": [
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "land_ofs_xy": [
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "design": "earlier design, h_land 0.4 m",
+   "gps": "G2",
+   "variant": "plnd_a_high",
+   "n": 30,
+   "le_0.10_origin": 15,
+   "le_0.10_camera": 15,
+   "le_0.30_origin": 16,
+   "le_0.30_camera": 16,
+   "gt_1m_origin": 14,
+   "gt_1m_camera": 14,
+   "median_origin_m": 0.109651,
+   "cam_pos_xy_frd": [
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "land_ofs_xy": [
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "design": "field design, blind LAND 0.8 m",
+   "gps": "G1",
+   "variant": "plnd_a",
+   "n": 30,
+   "le_0.10_origin": 22,
+   "le_0.10_camera": 24,
+   "le_0.30_origin": 24,
+   "le_0.30_camera": 24,
+   "gt_1m_origin": 4,
+   "gt_1m_camera": 4,
+   "median_origin_m": 0.064334,
+   "cam_pos_xy_frd": [
+    [
+     -0.019999999552965164,
+     -0.019999999552965164
+    ]
+   ],
+   "land_ofs_xy": [
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "design": "field design, blind LAND 0.8 m",
+   "gps": "G1",
+   "variant": "plnd_a_high",
+   "n": 30,
+   "le_0.10_origin": 29,
+   "le_0.10_camera": 29,
+   "le_0.30_origin": 30,
+   "le_0.30_camera": 30,
+   "gt_1m_origin": 0,
+   "gt_1m_camera": 0,
+   "median_origin_m": 0.050189,
+   "cam_pos_xy_frd": [
+    [
+     -0.019999999552965164,
+     -0.019999999552965164
+    ]
+   ],
+   "land_ofs_xy": [
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "design": "field design, blind LAND 0.8 m",
+   "gps": "G2",
+   "variant": "plnd_a",
+   "n": 30,
+   "le_0.10_origin": 3,
+   "le_0.10_camera": 4,
+   "le_0.30_origin": 5,
+   "le_0.30_camera": 5,
+   "gt_1m_origin": 25,
+   "gt_1m_camera": 25,
+   "median_origin_m": 2.503358,
+   "cam_pos_xy_frd": [
+    [
+     -0.019999999552965164,
+     -0.019999999552965164
+    ]
+   ],
+   "land_ofs_xy": [
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "design": "field design, blind LAND 0.8 m",
+   "gps": "G2",
+   "variant": "plnd_a_high",
+   "n": 30,
+   "le_0.10_origin": 13,
+   "le_0.10_camera": 13,
+   "le_0.30_origin": 16,
+   "le_0.30_camera": 16,
+   "gt_1m_origin": 14,
+   "gt_1m_camera": 14,
+   "median_origin_m": 0.203344,
+   "cam_pos_xy_frd": [
+    [
+     -0.019999999552965164,
+     -0.019999999552965164
+    ]
+   ],
+   "land_ofs_xy": [
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  }
+ ]
+}
