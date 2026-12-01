@@ -15,7 +15,7 @@ data/batches/*/batch.csv), and so do the results READMEs.
 | `field-2026-11-30-morning` | 3d2b1a9 | 2026-11-30 | 23 | field: code on the Pi for the morning observe flights F01-F03 |
 | `paper-30pp-before-condense` | 9027443 | 2026-11-30 | 3 | Paper before condensing to ~20-22 pages |
 | `paper-candidate-2026-11-30` | db993b4 | 2026-11-30 | 2 | Paper: Sec. VI notes the preliminary PX4 SITL version (ArduPilot used throughout); Sec. VII.A states the initial 37 deg design story with existing numbers |
-| `paper-submit-candidate-2026-12-01` | 585c62a | 2026-12-01 | 0 | Paper: third review |
+| `paper-submit-candidate-2026-12-01` | 9df17d1 | 2026-12-01 | 0 | Paper: Lee et al. as AIAA Paper 2024-0338 (Orlando, FL, 8-12 Jan. 2024, DOI); arXiv ID dropped; Malyuta et al. details confirmed |
 | `posthoc-td-fixes-2026-11-29` | d4a46b0 | 2026-11-30 | 24 | POST-HOC (not pre-registered, not flown): tracked-descent guard and cap fixes + G2 re-run (branch posthoc-td-fixes) |
 | `sim-certified-G1-2026-11-27` | 4ffc2de | 2026-11-27 | 107 | ArduPilot-SITL: certified nominal G1 main batch, naive37 G1, tilt sweep (results/main_certified_G1, naive_vs_certified_G1, tilt_sweep_certified_G1) |
 | `sim-fieldapp-decimate-2026-11-29` | 6f65717 | 2026-11-29 | 34 | ArduPilot-SITL: decimate 2 vs 1 (results/decimate_test) |
