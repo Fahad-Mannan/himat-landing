@@ -1,0 +1,201 @@
+{
+ "fig_geometry": {
+  "overlaps": [],
+  "printed_size_in": [
+   4.875,
+   3.0
+  ],
+  "style": [],
+  "m_full_m": 0.4677,
+  "arrow_endpoints_x_m": [
+   -0.1927,
+   0.275
+  ],
+  "arrow_span_m": 0.4677,
+  "data_vs_original": {
+   "n_before": 8,
+   "n_after": 8,
+   "identical": true,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "fig_margin_vs_tilt": {
+  "overlaps": [],
+  "printed_size_in": [
+   4.485,
+   2.9
+  ],
+  "style": [],
+  "data_vs_original": {
+   "n_before": 7,
+   "n_after": 7,
+   "identical": true,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "fig_tilt_sweep": {
+  "overlaps": [],
+  "printed_size_in": [
+   3.25,
+   5.6
+  ],
+  "style": [],
+  "data_vs_original": {
+   "n_before": 16,
+   "n_after": 16,
+   "identical": true,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "fig_naive_vs_cert": {
+  "overlaps": [],
+  "printed_size_in": [
+   6.5,
+   2.9
+  ],
+  "style": [],
+  "data_vs_original": {
+   "n_before": 25,
+   "n_after": 25,
+   "identical": true,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "fig_FD_errors": {
+  "overlaps": [],
+  "printed_size_in": [
+   5.525,
+   5.4
+  ],
+  "style": [],
+  "data_vs_original": {
+   "n_before": 30,
+   "n_after": 30,
+   "identical": true,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "fig_tracked_vs_blind": {
+  "overlaps": [],
+  "printed_size_in": [
+   4.875,
+   3.3
+  ],
+  "style": [],
+  "data_vs_original": {
+   "n_before": 16,
+   "n_after": 16,
+   "identical": true,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "fig_field_passes": {
+  "overlaps": [],
+  "printed_size_in": [
+   4.485,
+   3.6
+  ],
+  "style": [],
+  "data_vs_original": {
+   "n_before": 27,
+   "n_after": 27,
+   "identical": true,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "fig_architecture": {
+  "overlaps": [],
+  "printed_size_in": [
+   6.5,
+   3.6
+  ],
+  "style": [],
+  "layout_in": {
+   "sensors_w": 1.12,
+   "pi_w": 1.94,
+   "pixhawk_w": 1.73,
+   "gap1": 0.65,
+   "gap2": 0.99,
+   "pi_subbox_gap": 0.083
+  },
+  "data_vs_original": "diagram redrawn from the specification (no plotted data)"
+ },
+ "fig_frames": {
+  "overlaps": [],
+  "printed_size_in": [
+   5.2,
+   2.05
+  ],
+  "style": [],
+  "data_vs_original": {
+   "n_before": 8,
+   "n_after": 8,
+   "identical": false,
+   "missing": [
+    "('line', (-1.2, 0.0, 6.6, 0.0))"
+   ],
+   "extra": [
+    "('line', (-4.5, 0.0, 6.6, 0.0))"
+   ]
+  }
+ },
+ "fig_gps_fit": {
+  "overlaps": [],
+  "printed_size_in": [
+   6.5,
+   2.9
+  ],
+  "style": [],
+  "data_vs_original": {
+   "n_before": 86,
+   "n_after": 86,
+   "identical": true,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "fig_field_timeline": {
+  "overlaps": [],
+  "printed_size_in": [
+   5.85,
+   3.9
+  ],
+  "style": [],
+  "state_labels_drawn": [
+   "AP",
+   "AL",
+   "D",
+   "TD",
+   "LAND"
+  ],
+  "data_vs_original": {
+   "n_before": 11,
+   "n_after": 11,
+   "identical": true,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "fig_field_touchdown_2panel": {
+  "overlaps": [],
+  "printed_size_in": [
+   6.5,
+   3.6
+  ],
+  "style": [],
+  "data_vs_original": {
+   "n_before": 45,
+   "n_after": 45,
+   "identical": true,
+   "missing": [],
+   "extra": []
+  }
+ }
+}

@@ -48,13 +48,15 @@ preliminary version).
 ## Reproducing the figures and tables
 
 Run from the repository root. Float numbers follow the paper (numbered by first citation).
+`paper/figures/corrected/` holds the figures redrawn in the shared paper style (`paper/figures/paper_style.py`);
+`paper/figures/` holds the versions in the submitted manuscript.
 
 | Paper item | Source data | Command |
 |---|---|---|
-| Fig. 1 architecture, Fig. 3 frames, Fig. 6 GPS fit, Fig. 9 field-design errors, Fig. 14 field timeline (F05), Fig. 15 touchdown 2-panel | `results/gps_noise`, `results/field_design_G1/G2`, `results/field_2026-11-30`, `data/field/2026-11-30` | `python paper/figures/make_paper_extras.py` |
-| Fig. 4 geometry, Fig. 5 margin vs tilt, Fig. 7 tilt sweep, Fig. 8 naive vs certified, Fig. 10 tracked vs blind | `results/certified_field_design`, `results/figures_certified_G1`, `results/figures_field_design`, `results/tracked_descent_main/pairs.csv` | `python paper/figures/make_paper_figures.py` |
+| Fig. 1 architecture, Fig. 3 frames, Fig. 6 GPS fit, Fig. 14 field timeline (F05), Fig. 15 touchdown 2-panel | `results/gps_noise`, `results/field_2026-11-30`, `data/field/2026-11-30` | `python paper/figures/make_paper_extras.py --field-runs data/field/2026-11-30` (writes `paper/figures/corrected/`) |
+| Fig. 4 geometry, Fig. 5 margin vs tilt, Fig. 7 tilt sweep, Fig. 8 naive vs certified, Fig. 9 field-design errors, Fig. 10 tracked vs blind, Fig. 12 field hand-overs | `results/certified_field_design`, `results/figures_certified_G1/*.csv`, `results/figures_field_design/fig_FD_*_error.csv`, `results/tracked_descent_main/pairs.csv`, `results/field_2026-11-30/passes/passes.csv` | `python paper/figures/make_paper_figures.py` (writes `paper/figures/corrected/`) |
 | Fig. 2, 11, 13 photos | original photos (not released: camera metadata); the released PDFs/PNGs are metadata-free crops | `paper/figures/make_photo_figures.py` (needs the originals) |
-| Fig. 12 field hand-overs, Table 9 hand-overs, Table 10 field runs | `results/field_2026-11-30/field_runs.csv`, `passes/passes.csv` | `python analysis/field_figures.py --runs results/field_2026-11-30/field_runs.csv --passes results/field_2026-11-30/passes/passes.csv --out results/field_2026-11-30/figures` |
+| Table 9 hand-overs, Table 10 field runs | `results/field_2026-11-30/field_runs.csv`, `passes/passes.csv` | `python analysis/field_figures.py --runs results/field_2026-11-30/field_runs.csv --passes results/field_2026-11-30/passes/passes.csv --out results/field_2026-11-30/figures` |
 | Table 5 simulation outcomes with CIs | `results/*/summary.csv`, `data/batches/*/batch.csv` | `python paper/figures/make_paper_tables.py --batches data/batches` |
 | Table 6 tracked descent | `results/tracked_descent_main` (`pairs.csv`, `summary.json`, `extra_stats*`) | `analysis/` scripts named in `results/tracked_descent_main/README.md` |
 | Table 7 additional checks, Table 8 post-hoc checks | `results/tilt_sweep_certified_G1`, `naive_vs_certified_G1`, `rate_*`, `stress_certified_G1`, `gpsfree_certified_G1`, `gpsfree_touchdown_gap`, `field_app_sitl`, `decimate_test`, `latency_test`, `tracked_descent_test`, `field_passes_validation`, `z_offset_equivalence` | see each folder's README |
@@ -64,6 +66,7 @@ Run from the repository root. Float numbers follow the paper (numbered by first 
 | Entry window (Sec. V.C) | certificate code | `python analysis/entry_window.py --out results/entry_window_field_design` |
 | Holm family (Sec. VII.D) | `results/field_design_G1/paired.csv` | `results/holm_field_design_G1.csv` |
 | Holm sensitivity check over the six Table 6 McNemar tests (Sec. VII.C) | `results/tracked_descent_main/pairs.csv` | `results/holm_tracked_vs_blind_mcnemar.csv` |
+| Figure checks: overlaps, style, plotted data vs the original figure code | original scripts at a git ref; raw batch data (not released) for Figs. 7-9 | `python paper/figures/verify_figures.py --base <ref>` (writes `paper/figures/corrected/figure_checks.json`) |
 | PLND camera-offset sensitivity (Sec. VI) | per-run SITL summaries, ground truth and dataflash parameters (not released) | `python analysis/plnd_camera_offset.py --batches <batches dir> --out results/plnd_camera_offset_sensitivity` (outputs: `per_run.csv`, `summary.json`) |
 
 Some processing steps need inputs that are **not released**. Their processed outputs are in `results/`:
