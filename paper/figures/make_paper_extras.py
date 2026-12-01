@@ -230,6 +230,9 @@ def fig_frames():
 
 
 # ------------------------------------------------------------------ Fig. 6 GPS fit
+TITLE_PAD = 22                  # Fig. 6: room for (b)'s legend between its axes and its title
+
+
 def fig_gps_fit():
     d = json.loads((REPO / "results/gps_noise/fit_gps_noise.json").read_text())
     w = d["windows"]
@@ -250,7 +253,7 @@ def fig_gps_fit():
     a1.set_ylabel("Density [1/m]")
     a1.set_ylim(0, a1.get_ylim()[1] * 1.45)
     a1.legend(loc="upper left", handlelength=1.2)
-    a1.set_title(f"(a) Position deviations (field, n = {n} samples,\n2 logs)", loc="left")
+    a1.set_title("(a) Position deviations", loc="left", pad=TITLE_PAD)        # same pad as (b): same baseline
     for x, col, mk in ((w[0], C1, "o"), (w[1], C2, "s")):
         for axn in ("n", "e"):
             f = x[f"gm_fit_{axn}"]
@@ -268,7 +271,7 @@ def fig_gps_fit():
     a2.set_ylim(-1.2, 1.1)
     a2.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3, handlelength=1.0, columnspacing=0.8,
               borderaxespad=0.1)
-    a2.set_title("(b) Autocorrelation from the structure function", loc="left", pad=22)
+    a2.set_title("(b) Autocorrelation from the structure function", loc="left", pad=TITLE_PAD)
     return ps.save(fig, "fig_gps_fit", OUT)
 
 

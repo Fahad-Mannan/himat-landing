@@ -159,6 +159,14 @@
    "identical": true,
    "missing": [],
    "extra": []
+  },
+  "title_baselines_px_300dpi": {
+   "(a)": 834.0,
+   "(b)": 834.0
+  },
+  "axes_tops_px_300dpi": {
+   "(a)": 742.33,
+   "(b)": 742.33
   }
  },
  "fig_field_timeline": {
