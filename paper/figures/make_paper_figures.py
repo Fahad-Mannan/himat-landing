@@ -149,7 +149,7 @@ def fig_tilt_sweep():
                   s_guidance=0.75, x_down=0.0, z_down=-0.05, x_front=0.15, z_front=-0.03)
     tt = np.linspace(35, 56, 200)
     m = [geo.feasibility_full_tag(theta_deg=x, **geo_kw)["overlap_margin_full_tag_m"] for x in tt]
-    fig, axs = ps.figure(0.5, 5.6, nrows=4, sharex=True)
+    fig, axs = ps.figure(0.55, 5.6, nrows=4, sharex=True)
     axs[0].plot(tt, m, color=C1, lw=2)
     axs[0].axhline(0, color=INK2, lw=0.8)
     axs[0].set_ylabel("Predicted\nmargin $m_\\mathrm{full}$ [m]")
@@ -167,15 +167,15 @@ def fig_tilt_sweep():
                           [f(r, "succ10_ci95_hi") - f(r, "succ10_rate") for r in tab]], **eb)
     axs[3].set_ylim(0, 1.12)
     axs[3].set_ylabel("Success\n≤ 0.10 m")
-    axs[3].set_xlabel("Front-camera mount tilt [deg]\n(h_app 4 m, start 8 m from\nguidance tag)")
+    axs[3].set_xlabel("Front-camera mount tilt [deg]\n($h_\\mathrm{app}$ = 4 m, start 8 m from the guidance tag)")
     for ax in axs:
         ax.axvspan(lo_e, hi_e, color=C1, alpha=0.07, lw=0)
         ax.axvline(nominal, color=INK2, lw=0.8, ls=":")
     axs[0].set_ylim(min(m) - 0.15, max(m) + 0.75)
     axs[0].text(lo_e + 0.3, max(m) + 0.7, "predicted\nsize-aware\nwindow", color=INK, va="top")
     axs[0].text(nominal - 0.3, min(m) - 0.1, "nominal", color=INK, ha="right", va="bottom")
-    axs[0].set_title("Tilt sweep, hard switch, n = 20 per tilt\n(ArduPilot-SITL, G1). Bars: range\n"
-                     "(co-visibility), max (time),\n95 % CI (success)", loc="left")
+    fig.suptitle("Tilt sweep, hard switch (ArduPilot-SITL, G1, n = 20 per tilt)", x=0.01, ha="left",
+                 fontsize=ps.FS_TITLE, color=INK)
     return ps.save(fig, "fig_tilt_sweep", OUT)
 
 
